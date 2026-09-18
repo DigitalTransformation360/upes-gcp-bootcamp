@@ -1,0 +1,898 @@
+item_id,restaurant_id,item_name,category,price,is_veg,spice_level
+I00001,R0001,Dal Makhani,North Indian,202,true,1
+I00002,R0001,Shahi Paneer,North Indian,234,true,0
+I00003,R0001,Butter Chicken,North Indian,342,false,3
+I00004,R0001,Aloo Paratha,North Indian,84,true,0
+I00005,R0001,Tandoori Roti,North Indian,18,true,1
+I00006,R0001,Rajma Chawal,North Indian,157,true,1
+I00007,R0001,Kadhai Paneer,North Indian,309,true,2
+I00008,R0001,Chicken Curry,North Indian,255,false,2
+I00009,R0001,Masala Chai,North Indian,43,true,0
+I00010,R0001,Cold Coffee,North Indian,124,true,0
+I00011,R0001,Cappuccino,North Indian,187,true,0
+I00012,R0002,Veg Hakka Noodles,Chinese,144,true,3
+I00013,R0002,Chicken Fried Rice,Chinese,201,false,3
+I00014,R0002,Chilli Paneer,Chinese,265,true,2
+I00015,R0002,Manchurian Dry,Chinese,211,true,2
+I00016,R0002,Spring Rolls,Chinese,147,true,3
+I00017,R0002,Schezwan Noodles,Chinese,206,true,1
+I00018,R0002,Masala Chai,Chinese,41,true,2
+I00019,R0002,Cold Coffee,Chinese,159,true,2
+I00020,R0002,Cappuccino,Chinese,165,true,0
+I00021,R0003,Margherita Pizza,Pizza & Italian,266,true,3
+I00022,R0003,Farmhouse Pizza,Pizza & Italian,285,true,0
+I00023,R0003,Paneer Tikka Pizza,Pizza & Italian,298,true,1
+I00024,R0003,White Sauce Pasta,Pizza & Italian,209,true,3
+I00025,R0003,Garlic Bread,Pizza & Italian,138,true,3
+I00026,R0003,Cheese Burst Pizza,Pizza & Italian,409,true,2
+I00027,R0003,Masala Chai,Pizza & Italian,35,true,3
+I00028,R0003,Cold Coffee,Pizza & Italian,115,true,1
+I00029,R0003,Cappuccino,Pizza & Italian,130,true,3
+I00030,R0004,Veg Biryani,Biryani,250,true,2
+I00031,R0004,Chicken Biryani,Biryani,298,false,3
+I00032,R0004,Hyderabadi Dum Biryani,Biryani,307,true,2
+I00033,R0004,Seekh Kebab,Biryani,274,false,1
+I00034,R0004,Chicken Tikka,Biryani,257,false,1
+I00035,R0004,Masala Chai,Biryani,39,true,3
+I00036,R0004,Cold Coffee,Biryani,122,true,1
+I00037,R0004,Cappuccino,Biryani,134,true,1
+I00038,R0005,Masala Chai,Cafe & Bakery,44,true,2
+I00039,R0005,Cold Coffee,Cafe & Bakery,130,true,3
+I00040,R0005,Cappuccino,Cafe & Bakery,131,true,2
+I00041,R0005,Bun Maska,Cafe & Bakery,69,true,0
+I00042,R0005,Veg Sandwich,Cafe & Bakery,147,true,3
+I00043,R0005,Chocolate Croissant,Cafe & Bakery,144,true,0
+I00044,R0005,Maggi,Cafe & Bakery,74,true,3
+I00045,R0006,Masala Dosa,South Indian,149,true,0
+I00046,R0006,Plain Dosa,South Indian,101,true,1
+I00047,R0006,Idli Sambar,South Indian,120,true,2
+I00048,R0006,Medu Vada,South Indian,94,true,2
+I00049,R0006,Filter Coffee,South Indian,70,true,3
+I00050,R0006,Uttapam,South Indian,175,true,1
+I00051,R0007,Aloo Tikki,Street Food,72,true,0
+I00052,R0007,Golgappa (8),Street Food,53,true,3
+I00053,R0007,Veg Roll,Street Food,99,true,1
+I00054,R0007,Egg Roll,Street Food,150,false,1
+I00055,R0007,Chole Bhature,Street Food,163,true,0
+I00056,R0007,Pav Bhaji,Street Food,127,true,2
+I00057,R0007,Masala Chai,Street Food,38,true,1
+I00058,R0007,Cold Coffee,Street Food,126,true,2
+I00059,R0007,Cappuccino,Street Food,161,true,3
+I00060,R0008,Quinoa Bowl,Healthy Bowls,339,true,2
+I00061,R0008,Grilled Chicken Bowl,Healthy Bowls,324,false,3
+I00062,R0008,Greek Salad,Healthy Bowls,263,true,1
+I00063,R0008,Protein Shake,Healthy Bowls,179,true,3
+I00064,R0008,Fruit Bowl,Healthy Bowls,153,true,3
+I00065,R0008,Masala Chai,Healthy Bowls,39,true,3
+I00066,R0008,Cold Coffee,Healthy Bowls,127,true,1
+I00067,R0008,Cappuccino,Healthy Bowls,156,true,0
+I00068,R0009,Gulab Jamun (2),Desserts,80,true,1
+I00069,R0009,Brownie,Desserts,136,true,2
+I00070,R0009,Kulfi,Desserts,79,true,3
+I00071,R0009,Rabri,Desserts,137,true,0
+I00072,R0009,Ice Cream Tub,Desserts,247,true,1
+I00073,R0010,Steam Momos (6),Momos & Tibetan,111,true,0
+I00074,R0010,Fried Momos (6),Momos & Tibetan,136,true,1
+I00075,R0010,Tandoori Momos (6),Momos & Tibetan,174,true,2
+I00076,R0010,Chicken Momos (6),Momos & Tibetan,154,false,3
+I00077,R0010,Thukpa,Momos & Tibetan,168,true,2
+I00078,R0010,Chilli Momos,Momos & Tibetan,164,true,1
+I00079,R0010,Momo Platter,Momos & Tibetan,271,true,3
+I00080,R0010,Masala Chai,Momos & Tibetan,34,true,1
+I00081,R0010,Cold Coffee,Momos & Tibetan,119,true,1
+I00082,R0010,Cappuccino,Momos & Tibetan,183,true,3
+I00083,R0011,Dal Makhani,North Indian,193,true,2
+I00084,R0011,Shahi Paneer,North Indian,245,true,2
+I00085,R0011,Butter Chicken,North Indian,279,false,0
+I00086,R0011,Aloo Paratha,North Indian,71,true,3
+I00087,R0011,Tandoori Roti,North Indian,21,true,2
+I00088,R0011,Rajma Chawal,North Indian,166,true,0
+I00089,R0011,Kadhai Paneer,North Indian,296,true,2
+I00090,R0011,Chicken Curry,North Indian,329,false,0
+I00091,R0012,Veg Hakka Noodles,Chinese,182,true,3
+I00092,R0012,Chicken Fried Rice,Chinese,187,false,3
+I00093,R0012,Chilli Paneer,Chinese,244,true,3
+I00094,R0012,Manchurian Dry,Chinese,228,true,1
+I00095,R0012,Spring Rolls,Chinese,173,true,2
+I00096,R0012,Schezwan Noodles,Chinese,164,true,1
+I00097,R0012,Masala Chai,Chinese,50,true,3
+I00098,R0012,Cold Coffee,Chinese,147,true,2
+I00099,R0012,Cappuccino,Chinese,146,true,2
+I00100,R0013,Margherita Pizza,Pizza & Italian,209,true,0
+I00101,R0013,Farmhouse Pizza,Pizza & Italian,310,true,0
+I00102,R0013,Paneer Tikka Pizza,Pizza & Italian,338,true,1
+I00103,R0013,White Sauce Pasta,Pizza & Italian,244,true,3
+I00104,R0013,Garlic Bread,Pizza & Italian,135,true,1
+I00105,R0013,Cheese Burst Pizza,Pizza & Italian,443,true,2
+I00106,R0013,Masala Chai,Pizza & Italian,46,true,2
+I00107,R0013,Cold Coffee,Pizza & Italian,142,true,1
+I00108,R0013,Cappuccino,Pizza & Italian,178,true,3
+I00109,R0014,Veg Biryani,Biryani,189,true,0
+I00110,R0014,Chicken Biryani,Biryani,321,false,1
+I00111,R0014,Hyderabadi Dum Biryani,Biryani,285,true,0
+I00112,R0014,Seekh Kebab,Biryani,237,false,1
+I00113,R0014,Chicken Tikka,Biryani,262,false,0
+I00114,R0015,Masala Chai,Cafe & Bakery,39,true,2
+I00115,R0015,Cold Coffee,Cafe & Bakery,116,true,1
+I00116,R0015,Cappuccino,Cafe & Bakery,161,true,1
+I00117,R0015,Bun Maska,Cafe & Bakery,74,true,2
+I00118,R0015,Veg Sandwich,Cafe & Bakery,115,true,3
+I00119,R0015,Chocolate Croissant,Cafe & Bakery,161,true,1
+I00120,R0015,Maggi,Cafe & Bakery,74,true,2
+I00121,R0016,Masala Dosa,South Indian,125,true,3
+I00122,R0016,Plain Dosa,South Indian,118,true,3
+I00123,R0016,Idli Sambar,South Indian,123,true,0
+I00124,R0016,Medu Vada,South Indian,108,true,0
+I00125,R0016,Filter Coffee,South Indian,54,true,3
+I00126,R0016,Uttapam,South Indian,152,true,2
+I00127,R0017,Aloo Tikki,Street Food,86,true,0
+I00128,R0017,Golgappa (8),Street Food,73,true,2
+I00129,R0017,Veg Roll,Street Food,112,true,3
+I00130,R0017,Egg Roll,Street Food,146,false,1
+I00131,R0017,Chole Bhature,Street Food,150,true,2
+I00132,R0017,Pav Bhaji,Street Food,175,true,2
+I00133,R0017,Masala Chai,Street Food,38,true,2
+I00134,R0017,Cold Coffee,Street Food,155,true,1
+I00135,R0017,Cappuccino,Street Food,137,true,2
+I00136,R0018,Quinoa Bowl,Healthy Bowls,306,true,2
+I00137,R0018,Grilled Chicken Bowl,Healthy Bowls,358,false,1
+I00138,R0018,Greek Salad,Healthy Bowls,252,true,2
+I00139,R0018,Protein Shake,Healthy Bowls,225,true,3
+I00140,R0018,Fruit Bowl,Healthy Bowls,161,true,0
+I00141,R0019,Gulab Jamun (2),Desserts,91,true,1
+I00142,R0019,Brownie,Desserts,142,true,2
+I00143,R0019,Kulfi,Desserts,92,true,2
+I00144,R0019,Rabri,Desserts,147,true,3
+I00145,R0019,Ice Cream Tub,Desserts,253,true,3
+I00146,R0020,Steam Momos (6),Momos & Tibetan,110,true,0
+I00147,R0020,Fried Momos (6),Momos & Tibetan,120,true,0
+I00148,R0020,Tandoori Momos (6),Momos & Tibetan,157,true,1
+I00149,R0020,Chicken Momos (6),Momos & Tibetan,128,false,3
+I00150,R0020,Thukpa,Momos & Tibetan,137,true,3
+I00151,R0020,Chilli Momos,Momos & Tibetan,162,true,3
+I00152,R0020,Momo Platter,Momos & Tibetan,217,true,3
+I00153,R0020,Masala Chai,Momos & Tibetan,39,true,0
+I00154,R0020,Cold Coffee,Momos & Tibetan,138,true,2
+I00155,R0020,Cappuccino,Momos & Tibetan,169,true,2
+I00156,R0021,Dal Makhani,North Indian,203,true,3
+I00157,R0021,Shahi Paneer,North Indian,272,true,0
+I00158,R0021,Butter Chicken,North Indian,336,false,3
+I00159,R0021,Aloo Paratha,North Indian,70,true,0
+I00160,R0021,Tandoori Roti,North Indian,24,true,1
+I00161,R0021,Rajma Chawal,North Indian,149,true,2
+I00162,R0021,Kadhai Paneer,North Indian,307,true,3
+I00163,R0021,Chicken Curry,North Indian,276,false,3
+I00164,R0021,Masala Chai,North Indian,35,true,0
+I00165,R0021,Cold Coffee,North Indian,114,true,2
+I00166,R0021,Cappuccino,North Indian,170,true,2
+I00167,R0022,Veg Hakka Noodles,Chinese,169,true,3
+I00168,R0022,Chicken Fried Rice,Chinese,228,false,3
+I00169,R0022,Chilli Paneer,Chinese,232,true,1
+I00170,R0022,Manchurian Dry,Chinese,200,true,0
+I00171,R0022,Spring Rolls,Chinese,162,true,1
+I00172,R0022,Schezwan Noodles,Chinese,158,true,3
+I00173,R0023,Margherita Pizza,Pizza & Italian,271,true,0
+I00174,R0023,Farmhouse Pizza,Pizza & Italian,335,true,2
+I00175,R0023,Paneer Tikka Pizza,Pizza & Italian,304,true,2
+I00176,R0023,White Sauce Pasta,Pizza & Italian,232,true,0
+I00177,R0023,Garlic Bread,Pizza & Italian,134,true,1
+I00178,R0023,Cheese Burst Pizza,Pizza & Italian,410,true,3
+I00179,R0024,Veg Biryani,Biryani,205,true,3
+I00180,R0024,Chicken Biryani,Biryani,358,false,2
+I00181,R0024,Hyderabadi Dum Biryani,Biryani,289,true,2
+I00182,R0024,Seekh Kebab,Biryani,279,false,1
+I00183,R0024,Chicken Tikka,Biryani,277,false,2
+I00184,R0024,Masala Chai,Biryani,43,true,3
+I00185,R0024,Cold Coffee,Biryani,127,true,3
+I00186,R0024,Cappuccino,Biryani,130,true,1
+I00187,R0025,Masala Chai,Cafe & Bakery,36,true,0
+I00188,R0025,Cold Coffee,Cafe & Bakery,153,true,2
+I00189,R0025,Cappuccino,Cafe & Bakery,141,true,0
+I00190,R0025,Bun Maska,Cafe & Bakery,56,true,2
+I00191,R0025,Veg Sandwich,Cafe & Bakery,140,true,0
+I00192,R0025,Chocolate Croissant,Cafe & Bakery,154,true,0
+I00193,R0025,Maggi,Cafe & Bakery,72,true,0
+I00194,R0025,Masala Chai,Cafe & Bakery,46,true,0
+I00195,R0025,Cold Coffee,Cafe & Bakery,161,true,3
+I00196,R0025,Cappuccino,Cafe & Bakery,162,true,2
+I00197,R0026,Masala Dosa,South Indian,164,true,0
+I00198,R0026,Plain Dosa,South Indian,111,true,1
+I00199,R0026,Idli Sambar,South Indian,107,true,2
+I00200,R0026,Medu Vada,South Indian,89,true,1
+I00201,R0026,Filter Coffee,South Indian,74,true,0
+I00202,R0026,Uttapam,South Indian,134,true,3
+I00203,R0026,Masala Chai,South Indian,38,true,0
+I00204,R0026,Cold Coffee,South Indian,140,true,2
+I00205,R0026,Cappuccino,South Indian,180,true,2
+I00206,R0027,Aloo Tikki,Street Food,63,true,1
+I00207,R0027,Golgappa (8),Street Food,53,true,1
+I00208,R0027,Veg Roll,Street Food,132,true,3
+I00209,R0027,Egg Roll,Street Food,119,false,3
+I00210,R0027,Chole Bhature,Street Food,179,true,0
+I00211,R0027,Pav Bhaji,Street Food,121,true,1
+I00212,R0027,Masala Chai,Street Food,44,true,1
+I00213,R0027,Cold Coffee,Street Food,129,true,1
+I00214,R0027,Cappuccino,Street Food,185,true,3
+I00215,R0028,Quinoa Bowl,Healthy Bowls,239,true,1
+I00216,R0028,Grilled Chicken Bowl,Healthy Bowls,316,false,1
+I00217,R0028,Greek Salad,Healthy Bowls,299,true,2
+I00218,R0028,Protein Shake,Healthy Bowls,160,true,3
+I00219,R0028,Fruit Bowl,Healthy Bowls,178,true,2
+I00220,R0028,Masala Chai,Healthy Bowls,45,true,1
+I00221,R0028,Cold Coffee,Healthy Bowls,132,true,2
+I00222,R0028,Cappuccino,Healthy Bowls,140,true,1
+I00223,R0029,Gulab Jamun (2),Desserts,88,true,1
+I00224,R0029,Brownie,Desserts,122,true,0
+I00225,R0029,Kulfi,Desserts,90,true,3
+I00226,R0029,Rabri,Desserts,144,true,3
+I00227,R0029,Ice Cream Tub,Desserts,297,true,1
+I00228,R0030,Steam Momos (6),Momos & Tibetan,111,true,3
+I00229,R0030,Fried Momos (6),Momos & Tibetan,132,true,0
+I00230,R0030,Tandoori Momos (6),Momos & Tibetan,187,true,0
+I00231,R0030,Chicken Momos (6),Momos & Tibetan,172,false,0
+I00232,R0030,Thukpa,Momos & Tibetan,138,true,2
+I00233,R0030,Chilli Momos,Momos & Tibetan,196,true,2
+I00234,R0030,Momo Platter,Momos & Tibetan,238,true,2
+I00235,R0031,Dal Makhani,North Indian,176,true,0
+I00236,R0031,Shahi Paneer,North Indian,248,true,0
+I00237,R0031,Butter Chicken,North Indian,322,false,1
+I00238,R0031,Aloo Paratha,North Indian,99,true,3
+I00239,R0031,Tandoori Roti,North Indian,18,true,0
+I00240,R0031,Rajma Chawal,North Indian,187,true,3
+I00241,R0031,Kadhai Paneer,North Indian,298,true,2
+I00242,R0031,Chicken Curry,North Indian,328,false,2
+I00243,R0031,Masala Chai,North Indian,38,true,0
+I00244,R0031,Cold Coffee,North Indian,153,true,3
+I00245,R0031,Cappuccino,North Indian,184,true,2
+I00246,R0032,Veg Hakka Noodles,Chinese,137,true,3
+I00247,R0032,Chicken Fried Rice,Chinese,242,false,0
+I00248,R0032,Chilli Paneer,Chinese,286,true,2
+I00249,R0032,Manchurian Dry,Chinese,200,true,2
+I00250,R0032,Spring Rolls,Chinese,147,true,3
+I00251,R0032,Schezwan Noodles,Chinese,156,true,3
+I00252,R0033,Margherita Pizza,Pizza & Italian,238,true,2
+I00253,R0033,Farmhouse Pizza,Pizza & Italian,371,true,3
+I00254,R0033,Paneer Tikka Pizza,Pizza & Italian,344,true,2
+I00255,R0033,White Sauce Pasta,Pizza & Italian,282,true,2
+I00256,R0033,Garlic Bread,Pizza & Italian,107,true,0
+I00257,R0033,Cheese Burst Pizza,Pizza & Italian,423,true,1
+I00258,R0034,Veg Biryani,Biryani,230,true,3
+I00259,R0034,Chicken Biryani,Biryani,297,false,2
+I00260,R0034,Hyderabadi Dum Biryani,Biryani,334,true,1
+I00261,R0034,Seekh Kebab,Biryani,306,false,0
+I00262,R0034,Chicken Tikka,Biryani,330,false,1
+I00263,R0035,Masala Chai,Cafe & Bakery,44,true,3
+I00264,R0035,Cold Coffee,Cafe & Bakery,127,true,3
+I00265,R0035,Cappuccino,Cafe & Bakery,139,true,2
+I00266,R0035,Bun Maska,Cafe & Bakery,53,true,2
+I00267,R0035,Veg Sandwich,Cafe & Bakery,145,true,2
+I00268,R0035,Chocolate Croissant,Cafe & Bakery,140,true,2
+I00269,R0035,Maggi,Cafe & Bakery,87,true,0
+I00270,R0036,Masala Dosa,South Indian,169,true,1
+I00271,R0036,Plain Dosa,South Indian,106,true,3
+I00272,R0036,Idli Sambar,South Indian,86,true,0
+I00273,R0036,Medu Vada,South Indian,98,true,2
+I00274,R0036,Filter Coffee,South Indian,55,true,0
+I00275,R0036,Uttapam,South Indian,144,true,1
+I00276,R0036,Masala Chai,South Indian,38,true,1
+I00277,R0036,Cold Coffee,South Indian,123,true,2
+I00278,R0036,Cappuccino,South Indian,142,true,1
+I00279,R0037,Aloo Tikki,Street Food,75,true,3
+I00280,R0037,Golgappa (8),Street Food,62,true,2
+I00281,R0037,Veg Roll,Street Food,132,true,0
+I00282,R0037,Egg Roll,Street Food,144,false,1
+I00283,R0037,Chole Bhature,Street Food,130,true,3
+I00284,R0037,Pav Bhaji,Street Food,144,true,1
+I00285,R0038,Quinoa Bowl,Healthy Bowls,282,true,1
+I00286,R0038,Grilled Chicken Bowl,Healthy Bowls,278,false,1
+I00287,R0038,Greek Salad,Healthy Bowls,213,true,0
+I00288,R0038,Protein Shake,Healthy Bowls,157,true,0
+I00289,R0038,Fruit Bowl,Healthy Bowls,156,true,2
+I00290,R0038,Masala Chai,Healthy Bowls,37,true,0
+I00291,R0038,Cold Coffee,Healthy Bowls,117,true,0
+I00292,R0038,Cappuccino,Healthy Bowls,181,true,3
+I00293,R0039,Gulab Jamun (2),Desserts,75,true,0
+I00294,R0039,Brownie,Desserts,147,true,3
+I00295,R0039,Kulfi,Desserts,82,true,3
+I00296,R0039,Rabri,Desserts,121,true,3
+I00297,R0039,Ice Cream Tub,Desserts,257,true,2
+I00298,R0039,Masala Chai,Desserts,35,true,2
+I00299,R0039,Cold Coffee,Desserts,131,true,1
+I00300,R0039,Cappuccino,Desserts,181,true,0
+I00301,R0040,Steam Momos (6),Momos & Tibetan,86,true,0
+I00302,R0040,Fried Momos (6),Momos & Tibetan,108,true,3
+I00303,R0040,Tandoori Momos (6),Momos & Tibetan,136,true,0
+I00304,R0040,Chicken Momos (6),Momos & Tibetan,137,false,0
+I00305,R0040,Thukpa,Momos & Tibetan,168,true,0
+I00306,R0040,Chilli Momos,Momos & Tibetan,198,true,1
+I00307,R0040,Momo Platter,Momos & Tibetan,232,true,3
+I00308,R0040,Masala Chai,Momos & Tibetan,37,true,0
+I00309,R0040,Cold Coffee,Momos & Tibetan,144,true,2
+I00310,R0040,Cappuccino,Momos & Tibetan,180,true,2
+I00311,R0041,Dal Makhani,North Indian,177,true,2
+I00312,R0041,Shahi Paneer,North Indian,273,true,0
+I00313,R0041,Butter Chicken,North Indian,364,false,2
+I00314,R0041,Aloo Paratha,North Indian,78,true,2
+I00315,R0041,Tandoori Roti,North Indian,18,true,0
+I00316,R0041,Rajma Chawal,North Indian,181,true,1
+I00317,R0041,Kadhai Paneer,North Indian,308,true,1
+I00318,R0041,Chicken Curry,North Indian,306,false,1
+I00319,R0041,Masala Chai,North Indian,42,true,1
+I00320,R0041,Cold Coffee,North Indian,132,true,2
+I00321,R0041,Cappuccino,North Indian,174,true,0
+I00322,R0042,Veg Hakka Noodles,Chinese,153,true,2
+I00323,R0042,Chicken Fried Rice,Chinese,246,false,0
+I00324,R0042,Chilli Paneer,Chinese,282,true,3
+I00325,R0042,Manchurian Dry,Chinese,202,true,0
+I00326,R0042,Spring Rolls,Chinese,131,true,0
+I00327,R0042,Schezwan Noodles,Chinese,191,true,2
+I00328,R0042,Masala Chai,Chinese,49,true,3
+I00329,R0042,Cold Coffee,Chinese,159,true,1
+I00330,R0042,Cappuccino,Chinese,169,true,1
+I00331,R0043,Margherita Pizza,Pizza & Italian,238,true,2
+I00332,R0043,Farmhouse Pizza,Pizza & Italian,357,true,3
+I00333,R0043,Paneer Tikka Pizza,Pizza & Italian,386,true,0
+I00334,R0043,White Sauce Pasta,Pizza & Italian,235,true,3
+I00335,R0043,Garlic Bread,Pizza & Italian,106,true,3
+I00336,R0043,Cheese Burst Pizza,Pizza & Italian,474,true,0
+I00337,R0043,Masala Chai,Pizza & Italian,36,true,1
+I00338,R0043,Cold Coffee,Pizza & Italian,155,true,2
+I00339,R0043,Cappuccino,Pizza & Italian,182,true,0
+I00340,R0044,Veg Biryani,Biryani,257,true,2
+I00341,R0044,Chicken Biryani,Biryani,311,false,2
+I00342,R0044,Hyderabadi Dum Biryani,Biryani,379,true,2
+I00343,R0044,Seekh Kebab,Biryani,248,false,2
+I00344,R0044,Chicken Tikka,Biryani,322,false,1
+I00345,R0045,Masala Chai,Cafe & Bakery,50,true,3
+I00346,R0045,Cold Coffee,Cafe & Bakery,134,true,0
+I00347,R0045,Cappuccino,Cafe & Bakery,131,true,0
+I00348,R0045,Bun Maska,Cafe & Bakery,65,true,0
+I00349,R0045,Veg Sandwich,Cafe & Bakery,106,true,3
+I00350,R0045,Chocolate Croissant,Cafe & Bakery,130,true,2
+I00351,R0045,Maggi,Cafe & Bakery,75,true,0
+I00352,R0046,Masala Dosa,South Indian,140,true,2
+I00353,R0046,Plain Dosa,South Indian,116,true,1
+I00354,R0046,Idli Sambar,South Indian,110,true,0
+I00355,R0046,Medu Vada,South Indian,94,true,1
+I00356,R0046,Filter Coffee,South Indian,59,true,2
+I00357,R0046,Uttapam,South Indian,144,true,0
+I00358,R0047,Aloo Tikki,Street Food,68,true,0
+I00359,R0047,Golgappa (8),Street Food,74,true,3
+I00360,R0047,Veg Roll,Street Food,132,true,0
+I00361,R0047,Egg Roll,Street Food,130,false,3
+I00362,R0047,Chole Bhature,Street Food,170,true,3
+I00363,R0047,Pav Bhaji,Street Food,154,true,1
+I00364,R0048,Quinoa Bowl,Healthy Bowls,325,true,1
+I00365,R0048,Grilled Chicken Bowl,Healthy Bowls,363,false,1
+I00366,R0048,Greek Salad,Healthy Bowls,255,true,1
+I00367,R0048,Protein Shake,Healthy Bowls,218,true,3
+I00368,R0048,Fruit Bowl,Healthy Bowls,198,true,3
+I00369,R0049,Gulab Jamun (2),Desserts,73,true,1
+I00370,R0049,Brownie,Desserts,155,true,3
+I00371,R0049,Kulfi,Desserts,106,true,3
+I00372,R0049,Rabri,Desserts,114,true,3
+I00373,R0049,Ice Cream Tub,Desserts,318,true,3
+I00374,R0049,Masala Chai,Desserts,42,true,3
+I00375,R0049,Cold Coffee,Desserts,132,true,2
+I00376,R0049,Cappuccino,Desserts,185,true,3
+I00377,R0050,Steam Momos (6),Momos & Tibetan,79,true,3
+I00378,R0050,Fried Momos (6),Momos & Tibetan,122,true,3
+I00379,R0050,Tandoori Momos (6),Momos & Tibetan,141,true,3
+I00380,R0050,Chicken Momos (6),Momos & Tibetan,146,false,0
+I00381,R0050,Thukpa,Momos & Tibetan,143,true,1
+I00382,R0050,Chilli Momos,Momos & Tibetan,145,true,0
+I00383,R0050,Momo Platter,Momos & Tibetan,295,true,2
+I00384,R0051,Dal Makhani,North Indian,215,true,3
+I00385,R0051,Shahi Paneer,North Indian,216,true,0
+I00386,R0051,Butter Chicken,North Indian,292,false,2
+I00387,R0051,Aloo Paratha,North Indian,91,true,2
+I00388,R0051,Tandoori Roti,North Indian,18,true,2
+I00389,R0051,Rajma Chawal,North Indian,136,true,1
+I00390,R0051,Kadhai Paneer,North Indian,258,true,1
+I00391,R0051,Chicken Curry,North Indian,252,false,0
+I00392,R0051,Masala Chai,North Indian,49,true,3
+I00393,R0051,Cold Coffee,North Indian,159,true,1
+I00394,R0051,Cappuccino,North Indian,161,true,1
+I00395,R0052,Veg Hakka Noodles,Chinese,159,true,1
+I00396,R0052,Chicken Fried Rice,Chinese,184,false,1
+I00397,R0052,Chilli Paneer,Chinese,238,true,3
+I00398,R0052,Manchurian Dry,Chinese,218,true,1
+I00399,R0052,Spring Rolls,Chinese,156,true,0
+I00400,R0052,Schezwan Noodles,Chinese,164,true,0
+I00401,R0053,Margherita Pizza,Pizza & Italian,265,true,1
+I00402,R0053,Farmhouse Pizza,Pizza & Italian,315,true,0
+I00403,R0053,Paneer Tikka Pizza,Pizza & Italian,299,true,0
+I00404,R0053,White Sauce Pasta,Pizza & Italian,232,true,0
+I00405,R0053,Garlic Bread,Pizza & Italian,104,true,3
+I00406,R0053,Cheese Burst Pizza,Pizza & Italian,354,true,0
+I00407,R0054,Veg Biryani,Biryani,219,true,1
+I00408,R0054,Chicken Biryani,Biryani,259,false,1
+I00409,R0054,Hyderabadi Dum Biryani,Biryani,397,true,2
+I00410,R0054,Seekh Kebab,Biryani,262,false,3
+I00411,R0054,Chicken Tikka,Biryani,345,false,1
+I00412,R0055,Masala Chai,Cafe & Bakery,48,true,1
+I00413,R0055,Cold Coffee,Cafe & Bakery,137,true,2
+I00414,R0055,Cappuccino,Cafe & Bakery,185,true,1
+I00415,R0055,Bun Maska,Cafe & Bakery,67,true,3
+I00416,R0055,Veg Sandwich,Cafe & Bakery,142,true,2
+I00417,R0055,Chocolate Croissant,Cafe & Bakery,152,true,3
+I00418,R0055,Maggi,Cafe & Bakery,79,true,2
+I00419,R0055,Masala Chai,Cafe & Bakery,43,true,3
+I00420,R0055,Cold Coffee,Cafe & Bakery,119,true,1
+I00421,R0055,Cappuccino,Cafe & Bakery,172,true,0
+I00422,R0056,Masala Dosa,South Indian,156,true,0
+I00423,R0056,Plain Dosa,South Indian,110,true,3
+I00424,R0056,Idli Sambar,South Indian,117,true,2
+I00425,R0056,Medu Vada,South Indian,93,true,3
+I00426,R0056,Filter Coffee,South Indian,64,true,1
+I00427,R0056,Uttapam,South Indian,174,true,1
+I00428,R0056,Masala Chai,South Indian,46,true,3
+I00429,R0056,Cold Coffee,South Indian,119,true,2
+I00430,R0056,Cappuccino,South Indian,135,true,0
+I00431,R0057,Aloo Tikki,Street Food,71,true,1
+I00432,R0057,Golgappa (8),Street Food,67,true,2
+I00433,R0057,Veg Roll,Street Food,120,true,2
+I00434,R0057,Egg Roll,Street Food,149,false,0
+I00435,R0057,Chole Bhature,Street Food,137,true,0
+I00436,R0057,Pav Bhaji,Street Food,129,true,3
+I00437,R0058,Quinoa Bowl,Healthy Bowls,302,true,2
+I00438,R0058,Grilled Chicken Bowl,Healthy Bowls,282,false,1
+I00439,R0058,Greek Salad,Healthy Bowls,254,true,0
+I00440,R0058,Protein Shake,Healthy Bowls,207,true,0
+I00441,R0058,Fruit Bowl,Healthy Bowls,145,true,0
+I00442,R0059,Gulab Jamun (2),Desserts,88,true,2
+I00443,R0059,Brownie,Desserts,140,true,2
+I00444,R0059,Kulfi,Desserts,83,true,0
+I00445,R0059,Rabri,Desserts,144,true,2
+I00446,R0059,Ice Cream Tub,Desserts,225,true,0
+I00447,R0059,Masala Chai,Desserts,34,true,1
+I00448,R0059,Cold Coffee,Desserts,157,true,3
+I00449,R0059,Cappuccino,Desserts,183,true,3
+I00450,R0060,Steam Momos (6),Momos & Tibetan,103,true,0
+I00451,R0060,Fried Momos (6),Momos & Tibetan,128,true,1
+I00452,R0060,Tandoori Momos (6),Momos & Tibetan,171,true,0
+I00453,R0060,Chicken Momos (6),Momos & Tibetan,136,false,0
+I00454,R0060,Thukpa,Momos & Tibetan,172,true,1
+I00455,R0060,Chilli Momos,Momos & Tibetan,211,true,3
+I00456,R0060,Momo Platter,Momos & Tibetan,210,true,0
+I00457,R0060,Masala Chai,Momos & Tibetan,35,true,0
+I00458,R0060,Cold Coffee,Momos & Tibetan,157,true,1
+I00459,R0060,Cappuccino,Momos & Tibetan,181,true,3
+I00460,R0061,Dal Makhani,North Indian,223,true,0
+I00461,R0061,Shahi Paneer,North Indian,261,true,1
+I00462,R0061,Butter Chicken,North Indian,347,false,2
+I00463,R0061,Aloo Paratha,North Indian,70,true,1
+I00464,R0061,Tandoori Roti,North Indian,19,true,3
+I00465,R0061,Rajma Chawal,North Indian,137,true,3
+I00466,R0061,Kadhai Paneer,North Indian,234,true,2
+I00467,R0061,Chicken Curry,North Indian,322,false,2
+I00468,R0062,Veg Hakka Noodles,Chinese,158,true,0
+I00469,R0062,Chicken Fried Rice,Chinese,191,false,2
+I00470,R0062,Chilli Paneer,Chinese,215,true,0
+I00471,R0062,Manchurian Dry,Chinese,199,true,3
+I00472,R0062,Spring Rolls,Chinese,160,true,0
+I00473,R0062,Schezwan Noodles,Chinese,201,true,3
+I00474,R0063,Margherita Pizza,Pizza & Italian,253,true,2
+I00475,R0063,Farmhouse Pizza,Pizza & Italian,377,true,2
+I00476,R0063,Paneer Tikka Pizza,Pizza & Italian,360,true,0
+I00477,R0063,White Sauce Pasta,Pizza & Italian,286,true,0
+I00478,R0063,Garlic Bread,Pizza & Italian,126,true,1
+I00479,R0063,Cheese Burst Pizza,Pizza & Italian,400,true,3
+I00480,R0063,Masala Chai,Pizza & Italian,38,true,1
+I00481,R0063,Cold Coffee,Pizza & Italian,152,true,2
+I00482,R0063,Cappuccino,Pizza & Italian,158,true,2
+I00483,R0064,Veg Biryani,Biryani,215,true,3
+I00484,R0064,Chicken Biryani,Biryani,288,false,3
+I00485,R0064,Hyderabadi Dum Biryani,Biryani,394,true,3
+I00486,R0064,Seekh Kebab,Biryani,245,false,2
+I00487,R0064,Chicken Tikka,Biryani,278,false,1
+I00488,R0065,Masala Chai,Cafe & Bakery,41,true,1
+I00489,R0065,Cold Coffee,Cafe & Bakery,162,true,2
+I00490,R0065,Cappuccino,Cafe & Bakery,176,true,0
+I00491,R0065,Bun Maska,Cafe & Bakery,63,true,0
+I00492,R0065,Veg Sandwich,Cafe & Bakery,108,true,3
+I00493,R0065,Chocolate Croissant,Cafe & Bakery,160,true,3
+I00494,R0065,Maggi,Cafe & Bakery,68,true,1
+I00495,R0066,Masala Dosa,South Indian,145,true,3
+I00496,R0066,Plain Dosa,South Indian,118,true,3
+I00497,R0066,Idli Sambar,South Indian,94,true,1
+I00498,R0066,Medu Vada,South Indian,77,true,0
+I00499,R0066,Filter Coffee,South Indian,66,true,3
+I00500,R0066,Uttapam,South Indian,181,true,2
+I00501,R0067,Aloo Tikki,Street Food,66,true,0
+I00502,R0067,Golgappa (8),Street Food,64,true,2
+I00503,R0067,Veg Roll,Street Food,120,true,0
+I00504,R0067,Egg Roll,Street Food,132,false,3
+I00505,R0067,Chole Bhature,Street Food,183,true,3
+I00506,R0067,Pav Bhaji,Street Food,140,true,3
+I00507,R0067,Masala Chai,Street Food,45,true,3
+I00508,R0067,Cold Coffee,Street Food,121,true,3
+I00509,R0067,Cappuccino,Street Food,164,true,3
+I00510,R0068,Quinoa Bowl,Healthy Bowls,293,true,2
+I00511,R0068,Grilled Chicken Bowl,Healthy Bowls,366,false,2
+I00512,R0068,Greek Salad,Healthy Bowls,264,true,3
+I00513,R0068,Protein Shake,Healthy Bowls,223,true,0
+I00514,R0068,Fruit Bowl,Healthy Bowls,167,true,3
+I00515,R0069,Gulab Jamun (2),Desserts,76,true,1
+I00516,R0069,Brownie,Desserts,171,true,0
+I00517,R0069,Kulfi,Desserts,95,true,3
+I00518,R0069,Rabri,Desserts,108,true,1
+I00519,R0069,Ice Cream Tub,Desserts,281,true,1
+I00520,R0069,Masala Chai,Desserts,36,true,2
+I00521,R0069,Cold Coffee,Desserts,151,true,3
+I00522,R0069,Cappuccino,Desserts,141,true,2
+I00523,R0070,Steam Momos (6),Momos & Tibetan,98,true,0
+I00524,R0070,Fried Momos (6),Momos & Tibetan,135,true,0
+I00525,R0070,Tandoori Momos (6),Momos & Tibetan,193,true,0
+I00526,R0070,Chicken Momos (6),Momos & Tibetan,137,false,2
+I00527,R0070,Thukpa,Momos & Tibetan,151,true,3
+I00528,R0070,Chilli Momos,Momos & Tibetan,161,true,2
+I00529,R0070,Momo Platter,Momos & Tibetan,285,true,0
+I00530,R0071,Dal Makhani,North Indian,191,true,3
+I00531,R0071,Shahi Paneer,North Indian,211,true,1
+I00532,R0071,Butter Chicken,North Indian,361,false,0
+I00533,R0071,Aloo Paratha,North Indian,82,true,2
+I00534,R0071,Tandoori Roti,North Indian,20,true,2
+I00535,R0071,Rajma Chawal,North Indian,147,true,0
+I00536,R0071,Kadhai Paneer,North Indian,228,true,2
+I00537,R0071,Chicken Curry,North Indian,318,false,2
+I00538,R0071,Masala Chai,North Indian,47,true,2
+I00539,R0071,Cold Coffee,North Indian,131,true,3
+I00540,R0071,Cappuccino,North Indian,178,true,1
+I00541,R0072,Veg Hakka Noodles,Chinese,156,true,0
+I00542,R0072,Chicken Fried Rice,Chinese,224,false,1
+I00543,R0072,Chilli Paneer,Chinese,210,true,1
+I00544,R0072,Manchurian Dry,Chinese,194,true,0
+I00545,R0072,Spring Rolls,Chinese,127,true,1
+I00546,R0072,Schezwan Noodles,Chinese,209,true,2
+I00547,R0072,Masala Chai,Chinese,41,true,3
+I00548,R0072,Cold Coffee,Chinese,155,true,2
+I00549,R0072,Cappuccino,Chinese,174,true,2
+I00550,R0073,Margherita Pizza,Pizza & Italian,242,true,0
+I00551,R0073,Farmhouse Pizza,Pizza & Italian,300,true,1
+I00552,R0073,Paneer Tikka Pizza,Pizza & Italian,385,true,3
+I00553,R0073,White Sauce Pasta,Pizza & Italian,240,true,2
+I00554,R0073,Garlic Bread,Pizza & Italian,145,true,3
+I00555,R0073,Cheese Burst Pizza,Pizza & Italian,401,true,1
+I00556,R0073,Masala Chai,Pizza & Italian,43,true,3
+I00557,R0073,Cold Coffee,Pizza & Italian,134,true,0
+I00558,R0073,Cappuccino,Pizza & Italian,160,true,2
+I00559,R0074,Veg Biryani,Biryani,216,true,3
+I00560,R0074,Chicken Biryani,Biryani,334,false,2
+I00561,R0074,Hyderabadi Dum Biryani,Biryani,309,true,2
+I00562,R0074,Seekh Kebab,Biryani,307,false,3
+I00563,R0074,Chicken Tikka,Biryani,281,false,2
+I00564,R0075,Masala Chai,Cafe & Bakery,47,true,2
+I00565,R0075,Cold Coffee,Cafe & Bakery,134,true,0
+I00566,R0075,Cappuccino,Cafe & Bakery,140,true,0
+I00567,R0075,Bun Maska,Cafe & Bakery,59,true,3
+I00568,R0075,Veg Sandwich,Cafe & Bakery,144,true,1
+I00569,R0075,Chocolate Croissant,Cafe & Bakery,158,true,0
+I00570,R0075,Maggi,Cafe & Bakery,86,true,1
+I00571,R0076,Masala Dosa,South Indian,161,true,1
+I00572,R0076,Plain Dosa,South Indian,102,true,3
+I00573,R0076,Idli Sambar,South Indian,101,true,1
+I00574,R0076,Medu Vada,South Indian,93,true,1
+I00575,R0076,Filter Coffee,South Indian,70,true,3
+I00576,R0076,Uttapam,South Indian,146,true,1
+I00577,R0077,Aloo Tikki,Street Food,60,true,3
+I00578,R0077,Golgappa (8),Street Food,62,true,3
+I00579,R0077,Veg Roll,Street Food,99,true,3
+I00580,R0077,Egg Roll,Street Food,116,false,3
+I00581,R0077,Chole Bhature,Street Food,159,true,0
+I00582,R0077,Pav Bhaji,Street Food,173,true,2
+I00583,R0077,Masala Chai,Street Food,38,true,2
+I00584,R0077,Cold Coffee,Street Food,161,true,1
+I00585,R0077,Cappuccino,Street Food,153,true,0
+I00586,R0078,Quinoa Bowl,Healthy Bowls,349,true,3
+I00587,R0078,Grilled Chicken Bowl,Healthy Bowls,327,false,1
+I00588,R0078,Greek Salad,Healthy Bowls,213,true,0
+I00589,R0078,Protein Shake,Healthy Bowls,166,true,0
+I00590,R0078,Fruit Bowl,Healthy Bowls,181,true,0
+I00591,R0079,Gulab Jamun (2),Desserts,81,true,3
+I00592,R0079,Brownie,Desserts,168,true,1
+I00593,R0079,Kulfi,Desserts,87,true,2
+I00594,R0079,Rabri,Desserts,141,true,2
+I00595,R0079,Ice Cream Tub,Desserts,297,true,3
+I00596,R0080,Steam Momos (6),Momos & Tibetan,110,true,0
+I00597,R0080,Fried Momos (6),Momos & Tibetan,130,true,3
+I00598,R0080,Tandoori Momos (6),Momos & Tibetan,178,true,2
+I00599,R0080,Chicken Momos (6),Momos & Tibetan,170,false,3
+I00600,R0080,Thukpa,Momos & Tibetan,146,true,0
+I00601,R0080,Chilli Momos,Momos & Tibetan,165,true,1
+I00602,R0080,Momo Platter,Momos & Tibetan,273,true,3
+I00603,R0080,Masala Chai,Momos & Tibetan,49,true,2
+I00604,R0080,Cold Coffee,Momos & Tibetan,124,true,2
+I00605,R0080,Cappuccino,Momos & Tibetan,157,true,1
+I00606,R0081,Dal Makhani,North Indian,224,true,0
+I00607,R0081,Shahi Paneer,North Indian,210,true,0
+I00608,R0081,Butter Chicken,North Indian,365,false,0
+I00609,R0081,Aloo Paratha,North Indian,76,true,3
+I00610,R0081,Tandoori Roti,North Indian,19,true,1
+I00611,R0081,Rajma Chawal,North Indian,177,true,2
+I00612,R0081,Kadhai Paneer,North Indian,254,true,1
+I00613,R0081,Chicken Curry,North Indian,265,false,0
+I00614,R0082,Veg Hakka Noodles,Chinese,174,true,1
+I00615,R0082,Chicken Fried Rice,Chinese,203,false,3
+I00616,R0082,Chilli Paneer,Chinese,242,true,1
+I00617,R0082,Manchurian Dry,Chinese,229,true,1
+I00618,R0082,Spring Rolls,Chinese,119,true,0
+I00619,R0082,Schezwan Noodles,Chinese,191,true,3
+I00620,R0083,Margherita Pizza,Pizza & Italian,244,true,2
+I00621,R0083,Farmhouse Pizza,Pizza & Italian,344,true,3
+I00622,R0083,Paneer Tikka Pizza,Pizza & Italian,392,true,3
+I00623,R0083,White Sauce Pasta,Pizza & Italian,230,true,3
+I00624,R0083,Garlic Bread,Pizza & Italian,103,true,3
+I00625,R0083,Cheese Burst Pizza,Pizza & Italian,459,true,0
+I00626,R0084,Veg Biryani,Biryani,193,true,1
+I00627,R0084,Chicken Biryani,Biryani,276,false,1
+I00628,R0084,Hyderabadi Dum Biryani,Biryani,300,true,2
+I00629,R0084,Seekh Kebab,Biryani,239,false,0
+I00630,R0084,Chicken Tikka,Biryani,267,false,1
+I00631,R0085,Masala Chai,Cafe & Bakery,40,true,1
+I00632,R0085,Cold Coffee,Cafe & Bakery,119,true,2
+I00633,R0085,Cappuccino,Cafe & Bakery,160,true,0
+I00634,R0085,Bun Maska,Cafe & Bakery,67,true,1
+I00635,R0085,Veg Sandwich,Cafe & Bakery,113,true,1
+I00636,R0085,Chocolate Croissant,Cafe & Bakery,170,true,0
+I00637,R0085,Maggi,Cafe & Bakery,70,true,2
+I00638,R0085,Masala Chai,Cafe & Bakery,39,true,3
+I00639,R0085,Cold Coffee,Cafe & Bakery,161,true,0
+I00640,R0085,Cappuccino,Cafe & Bakery,129,true,0
+I00641,R0086,Masala Dosa,South Indian,128,true,0
+I00642,R0086,Plain Dosa,South Indian,100,true,2
+I00643,R0086,Idli Sambar,South Indian,99,true,2
+I00644,R0086,Medu Vada,South Indian,86,true,3
+I00645,R0086,Filter Coffee,South Indian,73,true,3
+I00646,R0086,Uttapam,South Indian,178,true,3
+I00647,R0086,Masala Chai,South Indian,35,true,0
+I00648,R0086,Cold Coffee,South Indian,149,true,2
+I00649,R0086,Cappuccino,South Indian,155,true,2
+I00650,R0087,Aloo Tikki,Street Food,75,true,1
+I00651,R0087,Golgappa (8),Street Food,71,true,2
+I00652,R0087,Veg Roll,Street Food,109,true,3
+I00653,R0087,Egg Roll,Street Food,137,false,1
+I00654,R0087,Chole Bhature,Street Food,147,true,0
+I00655,R0087,Pav Bhaji,Street Food,175,true,0
+I00656,R0087,Masala Chai,Street Food,44,true,0
+I00657,R0087,Cold Coffee,Street Food,158,true,2
+I00658,R0087,Cappuccino,Street Food,159,true,2
+I00659,R0088,Quinoa Bowl,Healthy Bowls,294,true,0
+I00660,R0088,Grilled Chicken Bowl,Healthy Bowls,332,false,1
+I00661,R0088,Greek Salad,Healthy Bowls,281,true,2
+I00662,R0088,Protein Shake,Healthy Bowls,207,true,1
+I00663,R0088,Fruit Bowl,Healthy Bowls,175,true,0
+I00664,R0089,Gulab Jamun (2),Desserts,88,true,0
+I00665,R0089,Brownie,Desserts,134,true,1
+I00666,R0089,Kulfi,Desserts,99,true,3
+I00667,R0089,Rabri,Desserts,137,true,3
+I00668,R0089,Ice Cream Tub,Desserts,287,true,1
+I00669,R0090,Steam Momos (6),Momos & Tibetan,86,true,1
+I00670,R0090,Fried Momos (6),Momos & Tibetan,112,true,1
+I00671,R0090,Tandoori Momos (6),Momos & Tibetan,176,true,3
+I00672,R0090,Chicken Momos (6),Momos & Tibetan,131,false,1
+I00673,R0090,Thukpa,Momos & Tibetan,148,true,1
+I00674,R0090,Chilli Momos,Momos & Tibetan,187,true,3
+I00675,R0090,Momo Platter,Momos & Tibetan,219,true,0
+I00676,R0090,Masala Chai,Momos & Tibetan,47,true,0
+I00677,R0090,Cold Coffee,Momos & Tibetan,141,true,1
+I00678,R0090,Cappuccino,Momos & Tibetan,165,true,0
+I00679,R0091,Dal Makhani,North Indian,178,true,1
+I00680,R0091,Shahi Paneer,North Indian,264,true,0
+I00681,R0091,Butter Chicken,North Indian,300,false,1
+I00682,R0091,Aloo Paratha,North Indian,86,true,2
+I00683,R0091,Tandoori Roti,North Indian,25,true,1
+I00684,R0091,Rajma Chawal,North Indian,174,true,1
+I00685,R0091,Kadhai Paneer,North Indian,300,true,1
+I00686,R0091,Chicken Curry,North Indian,256,false,0
+I00687,R0092,Veg Hakka Noodles,Chinese,196,true,0
+I00688,R0092,Chicken Fried Rice,Chinese,243,false,2
+I00689,R0092,Chilli Paneer,Chinese,251,true,0
+I00690,R0092,Manchurian Dry,Chinese,187,true,3
+I00691,R0092,Spring Rolls,Chinese,174,true,3
+I00692,R0092,Schezwan Noodles,Chinese,156,true,2
+I00693,R0092,Masala Chai,Chinese,41,true,1
+I00694,R0092,Cold Coffee,Chinese,141,true,3
+I00695,R0092,Cappuccino,Chinese,149,true,3
+I00696,R0093,Margherita Pizza,Pizza & Italian,239,true,3
+I00697,R0093,Farmhouse Pizza,Pizza & Italian,368,true,1
+I00698,R0093,Paneer Tikka Pizza,Pizza & Italian,412,true,3
+I00699,R0093,White Sauce Pasta,Pizza & Italian,234,true,0
+I00700,R0093,Garlic Bread,Pizza & Italian,148,true,1
+I00701,R0093,Cheese Burst Pizza,Pizza & Italian,328,true,2
+I00702,R0094,Veg Biryani,Biryani,265,true,2
+I00703,R0094,Chicken Biryani,Biryani,347,false,1
+I00704,R0094,Hyderabadi Dum Biryani,Biryani,372,true,1
+I00705,R0094,Seekh Kebab,Biryani,304,false,3
+I00706,R0094,Chicken Tikka,Biryani,320,false,1
+I00707,R0094,Masala Chai,Biryani,35,true,1
+I00708,R0094,Cold Coffee,Biryani,145,true,1
+I00709,R0094,Cappuccino,Biryani,138,true,3
+I00710,R0095,Masala Chai,Cafe & Bakery,47,true,2
+I00711,R0095,Cold Coffee,Cafe & Bakery,120,true,3
+I00712,R0095,Cappuccino,Cafe & Bakery,172,true,3
+I00713,R0095,Bun Maska,Cafe & Bakery,51,true,0
+I00714,R0095,Veg Sandwich,Cafe & Bakery,126,true,3
+I00715,R0095,Chocolate Croissant,Cafe & Bakery,150,true,3
+I00716,R0095,Maggi,Cafe & Bakery,74,true,1
+I00717,R0095,Masala Chai,Cafe & Bakery,38,true,2
+I00718,R0095,Cold Coffee,Cafe & Bakery,111,true,1
+I00719,R0095,Cappuccino,Cafe & Bakery,156,true,2
+I00720,R0096,Masala Dosa,South Indian,160,true,2
+I00721,R0096,Plain Dosa,South Indian,101,true,2
+I00722,R0096,Idli Sambar,South Indian,121,true,1
+I00723,R0096,Medu Vada,South Indian,83,true,0
+I00724,R0096,Filter Coffee,South Indian,58,true,1
+I00725,R0096,Uttapam,South Indian,187,true,2
+I00726,R0096,Masala Chai,South Indian,41,true,3
+I00727,R0096,Cold Coffee,South Indian,114,true,2
+I00728,R0096,Cappuccino,South Indian,129,true,1
+I00729,R0097,Aloo Tikki,Street Food,85,true,3
+I00730,R0097,Golgappa (8),Street Food,74,true,2
+I00731,R0097,Veg Roll,Street Food,107,true,2
+I00732,R0097,Egg Roll,Street Food,133,false,0
+I00733,R0097,Chole Bhature,Street Food,139,true,2
+I00734,R0097,Pav Bhaji,Street Food,136,true,2
+I00735,R0098,Quinoa Bowl,Healthy Bowls,272,true,2
+I00736,R0098,Grilled Chicken Bowl,Healthy Bowls,350,false,1
+I00737,R0098,Greek Salad,Healthy Bowls,293,true,3
+I00738,R0098,Protein Shake,Healthy Bowls,165,true,3
+I00739,R0098,Fruit Bowl,Healthy Bowls,189,true,2
+I00740,R0099,Gulab Jamun (2),Desserts,73,true,3
+I00741,R0099,Brownie,Desserts,151,true,1
+I00742,R0099,Kulfi,Desserts,100,true,1
+I00743,R0099,Rabri,Desserts,145,true,2
+I00744,R0099,Ice Cream Tub,Desserts,288,true,2
+I00745,R0100,Steam Momos (6),Momos & Tibetan,98,true,3
+I00746,R0100,Fried Momos (6),Momos & Tibetan,136,true,3
+I00747,R0100,Tandoori Momos (6),Momos & Tibetan,185,true,3
+I00748,R0100,Chicken Momos (6),Momos & Tibetan,159,false,1
+I00749,R0100,Thukpa,Momos & Tibetan,158,true,0
+I00750,R0100,Chilli Momos,Momos & Tibetan,163,true,0
+I00751,R0100,Momo Platter,Momos & Tibetan,238,true,0
+I00752,R0100,Masala Chai,Momos & Tibetan,45,true,1
+I00753,R0100,Cold Coffee,Momos & Tibetan,135,true,0
+I00754,R0100,Cappuccino,Momos & Tibetan,166,true,2
+I00755,R0101,Dal Makhani,North Indian,169,true,2
+I00756,R0101,Shahi Paneer,North Indian,281,true,2
+I00757,R0101,Butter Chicken,North Indian,333,false,0
+I00758,R0101,Aloo Paratha,North Indian,83,true,2
+I00759,R0101,Tandoori Roti,North Indian,20,true,0
+I00760,R0101,Rajma Chawal,North Indian,164,true,2
+I00761,R0101,Kadhai Paneer,North Indian,299,true,2
+I00762,R0101,Chicken Curry,North Indian,322,false,2
+I00763,R0102,Veg Hakka Noodles,Chinese,163,true,1
+I00764,R0102,Chicken Fried Rice,Chinese,247,false,0
+I00765,R0102,Chilli Paneer,Chinese,238,true,1
+I00766,R0102,Manchurian Dry,Chinese,166,true,1
+I00767,R0102,Spring Rolls,Chinese,168,true,2
+I00768,R0102,Schezwan Noodles,Chinese,204,true,2
+I00769,R0103,Margherita Pizza,Pizza & Italian,272,true,0
+I00770,R0103,Farmhouse Pizza,Pizza & Italian,375,true,0
+I00771,R0103,Paneer Tikka Pizza,Pizza & Italian,330,true,2
+I00772,R0103,White Sauce Pasta,Pizza & Italian,262,true,3
+I00773,R0103,Garlic Bread,Pizza & Italian,149,true,0
+I00774,R0103,Cheese Burst Pizza,Pizza & Italian,414,true,1
+I00775,R0104,Veg Biryani,Biryani,196,true,3
+I00776,R0104,Chicken Biryani,Biryani,299,false,0
+I00777,R0104,Hyderabadi Dum Biryani,Biryani,388,true,2
+I00778,R0104,Seekh Kebab,Biryani,246,false,1
+I00779,R0104,Chicken Tikka,Biryani,250,false,0
+I00780,R0104,Masala Chai,Biryani,38,true,0
+I00781,R0104,Cold Coffee,Biryani,120,true,2
+I00782,R0104,Cappuccino,Biryani,151,true,3
+I00783,R0105,Masala Chai,Cafe & Bakery,35,true,1
+I00784,R0105,Cold Coffee,Cafe & Bakery,136,true,3
+I00785,R0105,Cappuccino,Cafe & Bakery,142,true,3
+I00786,R0105,Bun Maska,Cafe & Bakery,74,true,1
+I00787,R0105,Veg Sandwich,Cafe & Bakery,121,true,2
+I00788,R0105,Chocolate Croissant,Cafe & Bakery,159,true,0
+I00789,R0105,Maggi,Cafe & Bakery,76,true,2
+I00790,R0106,Masala Dosa,South Indian,162,true,3
+I00791,R0106,Plain Dosa,South Indian,113,true,0
+I00792,R0106,Idli Sambar,South Indian,118,true,2
+I00793,R0106,Medu Vada,South Indian,102,true,3
+I00794,R0106,Filter Coffee,South Indian,66,true,1
+I00795,R0106,Uttapam,South Indian,129,true,0
+I00796,R0107,Aloo Tikki,Street Food,61,true,1
+I00797,R0107,Golgappa (8),Street Food,56,true,0
+I00798,R0107,Veg Roll,Street Food,127,true,0
+I00799,R0107,Egg Roll,Street Food,120,false,1
+I00800,R0107,Chole Bhature,Street Food,151,true,1
+I00801,R0107,Pav Bhaji,Street Food,154,true,1
+I00802,R0107,Masala Chai,Street Food,43,true,0
+I00803,R0107,Cold Coffee,Street Food,121,true,2
+I00804,R0107,Cappuccino,Street Food,183,true,0
+I00805,R0108,Quinoa Bowl,Healthy Bowls,267,true,2
+I00806,R0108,Grilled Chicken Bowl,Healthy Bowls,326,false,2
+I00807,R0108,Greek Salad,Healthy Bowls,281,true,2
+I00808,R0108,Protein Shake,Healthy Bowls,186,true,2
+I00809,R0108,Fruit Bowl,Healthy Bowls,193,true,1
+I00810,R0109,Gulab Jamun (2),Desserts,87,true,3
+I00811,R0109,Brownie,Desserts,130,true,1
+I00812,R0109,Kulfi,Desserts,105,true,3
+I00813,R0109,Rabri,Desserts,122,true,3
+I00814,R0109,Ice Cream Tub,Desserts,267,true,1
+I00815,R0110,Steam Momos (6),Momos & Tibetan,91,true,3
+I00816,R0110,Fried Momos (6),Momos & Tibetan,107,true,2
+I00817,R0110,Tandoori Momos (6),Momos & Tibetan,189,true,1
+I00818,R0110,Chicken Momos (6),Momos & Tibetan,159,false,3
+I00819,R0110,Thukpa,Momos & Tibetan,162,true,0
+I00820,R0110,Chilli Momos,Momos & Tibetan,199,true,3
+I00821,R0110,Momo Platter,Momos & Tibetan,258,true,0
+I00822,R0111,Dal Makhani,North Indian,181,true,0
+I00823,R0111,Shahi Paneer,North Indian,289,true,1
+I00824,R0111,Butter Chicken,North Indian,287,false,2
+I00825,R0111,Aloo Paratha,North Indian,79,true,2
+I00826,R0111,Tandoori Roti,North Indian,22,true,2
+I00827,R0111,Rajma Chawal,North Indian,138,true,3
+I00828,R0111,Kadhai Paneer,North Indian,319,true,1
+I00829,R0111,Chicken Curry,North Indian,349,false,2
+I00830,R0111,Masala Chai,North Indian,40,true,1
+I00831,R0111,Cold Coffee,North Indian,157,true,2
+I00832,R0111,Cappuccino,North Indian,158,true,0
+I00833,R0112,Veg Hakka Noodles,Chinese,142,true,1
+I00834,R0112,Chicken Fried Rice,Chinese,176,false,1
+I00835,R0112,Chilli Paneer,Chinese,223,true,3
+I00836,R0112,Manchurian Dry,Chinese,233,true,2
+I00837,R0112,Spring Rolls,Chinese,163,true,0
+I00838,R0112,Schezwan Noodles,Chinese,211,true,1
+I00839,R0113,Margherita Pizza,Pizza & Italian,201,true,3
+I00840,R0113,Farmhouse Pizza,Pizza & Italian,343,true,2
+I00841,R0113,Paneer Tikka Pizza,Pizza & Italian,386,true,0
+I00842,R0113,White Sauce Pasta,Pizza & Italian,204,true,2
+I00843,R0113,Garlic Bread,Pizza & Italian,122,true,2
+I00844,R0113,Cheese Burst Pizza,Pizza & Italian,413,true,0
+I00845,R0114,Veg Biryani,Biryani,212,true,0
+I00846,R0114,Chicken Biryani,Biryani,325,false,2
+I00847,R0114,Hyderabadi Dum Biryani,Biryani,338,true,3
+I00848,R0114,Seekh Kebab,Biryani,249,false,1
+I00849,R0114,Chicken Tikka,Biryani,287,false,2
+I00850,R0114,Masala Chai,Biryani,49,true,2
+I00851,R0114,Cold Coffee,Biryani,112,true,2
+I00852,R0114,Cappuccino,Biryani,137,true,1
+I00853,R0115,Masala Chai,Cafe & Bakery,44,true,0
+I00854,R0115,Cold Coffee,Cafe & Bakery,148,true,3
+I00855,R0115,Cappuccino,Cafe & Bakery,171,true,0
+I00856,R0115,Bun Maska,Cafe & Bakery,55,true,0
+I00857,R0115,Veg Sandwich,Cafe & Bakery,122,true,2
+I00858,R0115,Chocolate Croissant,Cafe & Bakery,161,true,3
+I00859,R0115,Maggi,Cafe & Bakery,73,true,3
+I00860,R0116,Masala Dosa,South Indian,175,true,2
+I00861,R0116,Plain Dosa,South Indian,101,true,3
+I00862,R0116,Idli Sambar,South Indian,97,true,3
+I00863,R0116,Medu Vada,South Indian,105,true,0
+I00864,R0116,Filter Coffee,South Indian,57,true,0
+I00865,R0116,Uttapam,South Indian,155,true,2
+I00866,R0116,Masala Chai,South Indian,40,true,1
+I00867,R0116,Cold Coffee,South Indian,128,true,1
+I00868,R0116,Cappuccino,South Indian,154,true,0
+I00869,R0117,Aloo Tikki,Street Food,80,true,3
+I00870,R0117,Golgappa (8),Street Food,64,true,0
+I00871,R0117,Veg Roll,Street Food,116,true,0
+I00872,R0117,Egg Roll,Street Food,161,false,0
+I00873,R0117,Chole Bhature,Street Food,186,true,3
+I00874,R0117,Pav Bhaji,Street Food,126,true,3
+I00875,R0118,Quinoa Bowl,Healthy Bowls,242,true,2
+I00876,R0118,Grilled Chicken Bowl,Healthy Bowls,301,false,0
+I00877,R0118,Greek Salad,Healthy Bowls,294,true,0
+I00878,R0118,Protein Shake,Healthy Bowls,209,true,2
+I00879,R0118,Fruit Bowl,Healthy Bowls,195,true,0
+I00880,R0118,Masala Chai,Healthy Bowls,46,true,2
+I00881,R0118,Cold Coffee,Healthy Bowls,161,true,2
+I00882,R0118,Cappuccino,Healthy Bowls,182,true,1
+I00883,R0119,Gulab Jamun (2),Desserts,68,true,2
+I00884,R0119,Brownie,Desserts,158,true,2
+I00885,R0119,Kulfi,Desserts,106,true,1
+I00886,R0119,Rabri,Desserts,138,true,0
+I00887,R0119,Ice Cream Tub,Desserts,223,true,0
+I00888,R0119,Masala Chai,Desserts,43,true,0
+I00889,R0119,Cold Coffee,Desserts,141,true,3
+I00890,R0119,Cappuccino,Desserts,141,true,0
+I00891,R0120,Steam Momos (6),Momos & Tibetan,105,true,1
+I00892,R0120,Fried Momos (6),Momos & Tibetan,94,true,3
+I00893,R0120,Tandoori Momos (6),Momos & Tibetan,181,true,1
+I00894,R0120,Chicken Momos (6),Momos & Tibetan,151,false,0
+I00895,R0120,Thukpa,Momos & Tibetan,179,true,0
+I00896,R0120,Chilli Momos,Momos & Tibetan,163,true,1
+I00897,R0120,Momo Platter,Momos & Tibetan,288,true,3

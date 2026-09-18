@@ -1,0 +1,121 @@
+restaurant_id,name,area,cuisine,rating,is_veg_only,avg_prep_min,lat,lng,partner_since
+R0001,Malsi Tandoor House,Dalanwala,North Indian,4,true,26,30.32,78.08,2024-03-10
+R0002,Doon Wok Cafe,Bidholi,Chinese,3.42,true,21,30.37,78.07,2024-11-21
+R0003,Robber Pizza Station,Clock Tower,Pizza & Italian,4.71,false,14,30.34,77.95,2025-05-02
+R0004,Shikhar Dum Factory,Rajpur Road,Biryani,4.38,false,26,30.35,77.98,2023-03-18
+R0005,Litchi Cookie Factory,Race Course,Cafe & Bakery,3.91,false,26,30.38,78.1,2025-07-04
+R0006,Sahib Dosa Station,Clock Tower,South Indian,3.81,false,14,30.38,77.97,2024-05-03
+R0007,Doon Roll Co.,Dalanwala,Street Food,4.23,false,17,30.36,78.02,2024-09-05
+R0008,Guchhupani Bowl Express,Race Course,Healthy Bowls,4.76,true,19,30.36,77.96,2024-08-19
+R0009,Tibetan Kulfi Corner,Patel Nagar,Desserts,3.78,false,8,30.4,77.95,2025-02-01
+R0010,Sulphur Steam Co.,Rajpur Road,Momos & Tibetan,3.87,false,13,30.37,77.95,2024-05-20
+R0011,Cantt Curry Point,Clock Tower,North Indian,3.6,true,26,30.32,77.98,2023-07-26
+R0012,Basmati Wok Adda,Race Course,Chinese,4.38,false,22,30.32,77.95,2025-12-05
+R0013,Dakpathar Pizza Point,Rajpur Road,Pizza & Italian,3.51,false,24,30.36,78.03,2025-11-24
+R0014,Himalaya Handi Station,Bidholi,Biryani,3.59,false,26,30.36,78.03,2023-01-05
+R0015,Dakpathar Coffee Point,Rajpur Road,Cafe & Bakery,3.7,false,24,30.4,77.99,2024-12-14
+R0016,Doon Idli Point,Prem Nagar,South Indian,4.65,true,18,30.29,78.03,2024-05-12
+R0017,Cantt Tikki House,ISBT,Street Food,4.58,true,18,30.39,77.99,2023-07-24
+R0018,Robber Green Express,Sahastradhara Road,Healthy Bowls,4.27,true,13,30.41,77.98,2025-07-13
+R0019,Litchi Kulfi Adda,Sahastradhara Road,Desserts,4.18,false,13,30.31,78.03,2023-01-19
+R0020,Cantt Thukpa Hub,Prem Nagar,Momos & Tibetan,4.21,false,12,30.3,77.96,2023-06-18
+R0021,Tibetan Dhaba Corner,Clement Town,North Indian,3.88,true,15,30.41,78.05,2025-07-24
+R0022,Pahadi Hakka Point,Rajpur Road,Chinese,3.59,false,22,30.31,77.96,2024-04-25
+R0023,Basmati Pasta Express,ISBT,Pizza & Italian,4.77,true,23,30.31,78.08,2023-09-24
+R0024,Pahadi Biryani Cafe,Race Course,Biryani,4.4,false,19,30.32,78.1,2025-02-05
+R0025,Robber Coffee Adda,Clock Tower,Cafe & Bakery,4.24,true,17,30.4,78.08,2023-11-12
+R0026,Ghanta Ghar Sambar Corner,Rajpur Road,South Indian,4.16,false,13,30.3,77.97,2025-05-20
+R0027,Litchi Roll Express,Sahastradhara Road,Street Food,4.13,false,18,30.32,77.98,2025-09-19
+R0028,Malsi Protein Junction,Rajpur Road,Healthy Bowls,3.74,true,26,30.3,78,2023-04-15
+R0029,Sulphur Rabri Adda,Race Course,Desserts,4.7,false,16,30.29,78.09,2024-09-13
+R0030,Ghanta Ghar Steam Point,Sahastradhara Road,Momos & Tibetan,3.62,false,17,30.33,77.99,2025-04-25
+R0031,Mussoorie Curry Cafe,Race Course,North Indian,4.34,false,20,30.36,78,2023-09-04
+R0032,Malsi Hakka Co.,Rajpur Road,Chinese,3.77,false,16,30.29,78.05,2023-09-03
+R0033,Ghanta Ghar Pasta Co.,Sahastradhara Road,Pizza & Italian,4.11,false,8,30.36,77.98,2023-07-06
+R0034,Malsi Kebab Express,Clock Tower,Biryani,4.43,false,18,30.31,78.1,2024-01-26
+R0035,Malsi Chai Station,Bidholi,Cafe & Bakery,4.55,true,23,30.31,78.09,2024-06-24
+R0036,Tibetan Dosa Junction,Patel Nagar,South Indian,3.89,true,14,30.4,78.08,2023-08-13
+R0037,Himalaya Tikki Factory,Jakhan,Street Food,3.41,false,11,30.3,78.04,2024-07-26
+R0038,Pahadi Protein Factory,Dalanwala,Healthy Bowls,3.58,false,19,30.37,78.05,2025-01-13
+R0039,Sulphur Brownie House,Race Course,Desserts,4.73,true,11,30.29,78.01,2023-05-01
+R0040,Robber Dumpling Station,Jakhan,Momos & Tibetan,4.79,true,19,30.4,77.97,2024-06-07
+R0041,Basmati Dhaba Station,Clement Town,North Indian,4.47,true,16,30.38,78.01,2024-09-16
+R0042,Cantt Wok Corner,Prem Nagar,Chinese,4.86,false,8,30.3,78.06,2024-07-02
+R0043,Pahadi Oven Point,Clock Tower,Pizza & Italian,4.88,false,12,30.35,78,2023-11-12
+R0044,Litchi Biryani Kitchen,Jakhan,Biryani,4.5,false,21,30.4,77.98,2024-11-11
+R0045,Shikhar Bake Station,Ballupur,Cafe & Bakery,3.73,false,21,30.39,78.09,2024-12-07
+R0046,Pahadi Sambar Junction,Rajpur Road,South Indian,4.27,true,11,30.34,78.06,2025-01-18
+R0047,Litchi Roll House,Bidholi,Street Food,3.75,false,22,30.37,77.99,2024-12-05
+R0048,Malsi Bowl Station,Dalanwala,Healthy Bowls,4.18,false,17,30.3,78.11,2023-03-02
+R0049,Cantt Rabri Point,Race Course,Desserts,4.13,false,14,30.32,78.07,2023-07-07
+R0050,Doon Steam Co.,Prem Nagar,Momos & Tibetan,4.79,true,21,30.36,78,2023-01-02
+R0051,Rispana Curry Factory,Race Course,North Indian,3.73,true,26,30.38,77.96,2025-03-13
+R0052,Shikhar Hakka Corner,Rajpur Road,Chinese,4.26,false,25,30.31,77.99,2024-01-22
+R0053,Guchhupani Oven Junction,Jakhan,Pizza & Italian,4.42,false,20,30.38,77.97,2023-01-06
+R0054,Guchhupani Dum Cafe,Dalanwala,Biryani,4.02,false,10,30.38,78.03,2025-12-09
+R0055,Pahadi Bake Adda,Prem Nagar,Cafe & Bakery,4.76,false,16,30.32,77.96,2023-03-26
+R0056,Basmati Sambar Corner,Rajpur Road,South Indian,4.37,true,23,30.35,78.01,2024-02-13
+R0057,Tibetan Tikki Express,Bidholi,Street Food,4.26,false,24,30.35,78,2023-06-09
+R0058,Mindrolling Salad Hub,Clement Town,Healthy Bowls,4.56,false,14,30.31,78.08,2023-06-10
+R0059,Guchhupani Brownie Factory,Sahastradhara Road,Desserts,4.63,false,15,30.37,77.99,2024-06-20
+R0060,Robber Momo Junction,Sahastradhara Road,Momos & Tibetan,4.45,true,26,30.4,78,2023-09-21
+R0061,Shikhar Butter Hub,Jakhan,North Indian,4.58,false,15,30.31,77.96,2023-09-25
+R0062,Mindrolling Noodle Point,Bidholi,Chinese,3.92,false,24,30.4,78.06,2023-10-25
+R0063,Doon Pizza Corner,Jakhan,Pizza & Italian,3.75,false,22,30.41,78.09,2023-09-20
+R0064,Guchhupani Handi House,Clock Tower,Biryani,3.67,false,20,30.39,78.09,2025-12-07
+R0065,Himalaya Cookie Junction,Prem Nagar,Cafe & Bakery,4.24,false,26,30.34,78.05,2024-05-21
+R0066,Mussoorie Dosa Adda,Clement Town,South Indian,3.46,false,15,30.39,77.99,2023-06-08
+R0067,Tibetan Roll House,Bidholi,Street Food,3.82,true,26,30.37,78.11,2023-09-07
+R0068,Dakpathar Green Factory,Patel Nagar,Healthy Bowls,3.87,false,26,30.32,78.07,2024-03-27
+R0069,Rispana Scoop Cafe,Clock Tower,Desserts,3.49,true,23,30.37,78.06,2025-09-08
+R0070,Himalaya Steam Factory,Clock Tower,Momos & Tibetan,4.73,false,9,30.38,78.07,2025-07-13
+R0071,Chakrata Butter Hub,Clement Town,North Indian,4.09,false,19,30.32,78.04,2023-09-28
+R0072,Cantt Noodle Junction,Rajpur Road,Chinese,4.72,true,25,30.39,77.99,2025-08-26
+R0073,Basmati Oven Kitchen,Clement Town,Pizza & Italian,4.3,false,15,30.29,78.08,2025-10-15
+R0074,Ghanta Ghar Biryani Express,Sahastradhara Road,Biryani,4.64,false,11,30.38,78.07,2025-09-16
+R0075,Robber Cookie Junction,Clock Tower,Cafe & Bakery,4.07,true,11,30.3,77.98,2023-08-10
+R0076,Himalaya Filter Factory,Ballupur,South Indian,4.82,false,14,30.34,77.97,2024-07-16
+R0077,Guchhupani Chaat Express,Ballupur,Street Food,3.51,true,8,30.37,78.05,2023-12-16
+R0078,Malsi Protein Factory,Clement Town,Healthy Bowls,3.8,false,9,30.33,78.01,2023-08-25
+R0079,Sulphur Rabri Junction,Bidholi,Desserts,3.93,false,19,30.37,77.98,2023-01-16
+R0080,Shikhar Momo Hub,Clock Tower,Momos & Tibetan,3.68,false,24,30.37,77.97,2024-10-24
+R0081,Malsi Curry Point,Rajpur Road,North Indian,4.62,false,12,30.34,78.04,2023-12-25
+R0082,Sulphur Chilli Hub,Patel Nagar,Chinese,4.47,false,25,30.32,78.04,2024-02-14
+R0083,Tapkeshwar Oven Cafe,Jakhan,Pizza & Italian,4.14,true,11,30.38,78.07,2025-04-12
+R0084,Guchhupani Biryani Station,Bidholi,Biryani,4.05,false,15,30.36,78.08,2024-10-19
+R0085,Cantt Chai Junction,Rajpur Road,Cafe & Bakery,4.42,false,12,30.36,78.08,2025-07-28
+R0086,Mussoorie Sambar Co.,Prem Nagar,South Indian,3.95,true,25,30.33,77.98,2024-09-16
+R0087,Cantt Chaat Cafe,Bidholi,Street Food,4.23,false,23,30.3,77.95,2025-01-10
+R0088,Cantt Green Station,ISBT,Healthy Bowls,3.57,false,9,30.3,78.06,2025-04-11
+R0089,Basmati Brownie Co.,Dalanwala,Desserts,4.79,false,16,30.33,77.97,2024-02-04
+R0090,Mindrolling Dumpling Kitchen,Clock Tower,Momos & Tibetan,4.37,true,21,30.41,78.06,2025-11-17
+R0091,Mussoorie Tandoor Cafe,Clement Town,North Indian,4.66,false,26,30.4,78.02,2024-06-13
+R0092,Chakrata Hakka Cafe,Clock Tower,Chinese,3.76,true,11,30.3,78.03,2025-08-12
+R0093,Ghanta Ghar Pizza Kitchen,Jakhan,Pizza & Italian,4.7,false,23,30.39,78.01,2024-11-12
+R0094,Tibetan Biryani Corner,Clement Town,Biryani,3.77,false,16,30.35,78.05,2023-06-13
+R0095,Chakrata Chai Factory,Clement Town,Cafe & Bakery,4.8,false,10,30.38,78.08,2025-07-11
+R0096,Tapkeshwar Idli House,Clock Tower,South Indian,4.35,false,8,30.38,78.04,2023-04-22
+R0097,Himalaya Chaat Station,Clock Tower,Street Food,3.58,true,9,30.35,77.96,2025-12-09
+R0098,Tapkeshwar Protein Cafe,Clock Tower,Healthy Bowls,4.28,false,10,30.4,78.08,2023-04-02
+R0099,Rispana Rabri Station,Bidholi,Desserts,4.09,false,16,30.34,78.07,2024-04-19
+R0100,Himalaya Steam Express,Jakhan,Momos & Tibetan,3.42,true,20,30.4,77.98,2024-08-08
+R0101,Mussoorie Butter Co.,Sahastradhara Road,North Indian,3.48,true,9,30.35,77.99,2024-09-18
+R0102,Mussoorie Chilli Kitchen,Clock Tower,Chinese,3.98,false,23,30.33,77.97,2025-05-24
+R0103,Basmati Pasta Co.,Jakhan,Pizza & Italian,4.31,true,12,30.36,77.97,2024-03-19
+R0104,Doon Biryani Point,Jakhan,Biryani,4.81,false,21,30.35,78.08,2023-04-20
+R0105,Shikhar Coffee Adda,Clock Tower,Cafe & Bakery,4.17,false,23,30.37,78.03,2023-03-24
+R0106,Ghanta Ghar Sambar Junction,Clement Town,South Indian,4.86,false,12,30.32,77.96,2025-09-01
+R0107,Mindrolling Chaat Factory,Ballupur,Street Food,3.6,true,13,30.39,78.02,2025-06-11
+R0108,Sahib Bowl Co.,Prem Nagar,Healthy Bowls,3.84,false,24,30.35,77.99,2024-09-16
+R0109,Robber Brownie Express,Clock Tower,Desserts,3.61,false,25,30.36,77.99,2025-05-17
+R0110,Tibetan Momo Junction,Clement Town,Momos & Tibetan,3.8,true,23,30.3,78.1,2023-07-13
+R0111,Sulphur Dhaba Express,ISBT,North Indian,4.44,true,11,30.31,78,2025-02-19
+R0112,Shikhar Hakka Cafe,Race Course,Chinese,3.99,false,16,30.35,77.98,2023-08-24
+R0113,Ghanta Ghar Oven House,Sahastradhara Road,Pizza & Italian,4.29,false,23,30.37,77.96,2023-03-18
+R0114,Himalaya Handi Hub,Race Course,Biryani,3.92,true,24,30.39,77.97,2023-05-02
+R0115,Sahib Cookie Corner,ISBT,Cafe & Bakery,4.35,true,12,30.39,78.03,2025-05-23
+R0116,Pahadi Filter Express,Clement Town,South Indian,3.56,false,21,30.39,78.05,2025-06-27
+R0117,Pahadi Chaat Hub,Clock Tower,Street Food,4.69,true,26,30.31,77.95,2023-12-04
+R0118,Malsi Bowl Co.,Clock Tower,Healthy Bowls,3.77,false,19,30.34,77.98,2024-05-20
+R0119,Tapkeshwar Kulfi Junction,Sahastradhara Road,Desserts,3.71,true,20,30.4,78.05,2025-01-04
+R0120,Cantt Steam Kitchen,Jakhan,Momos & Tibetan,4.89,false,9,30.33,78.04,2025-06-09

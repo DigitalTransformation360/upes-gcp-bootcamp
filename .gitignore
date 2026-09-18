@@ -1,0 +1,15 @@
+# Real student roster: contains personal emails. Never commit it.
+00-setup/students.csv
+*.roster.csv
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

@@ -1,0 +1,9 @@
+match_id,match_date,venue,home_team,away_team,start_ts,winner
+DPL2026-01,2026-05-03,Mussoorie Hill Ground,Doon Dragons,Haridwar Hurricanes,2026-05-03 19:30:00+05:30,Haridwar Hurricanes
+DPL2026-02,2026-05-08,"Doon Cricket Ground, Dehradun",Mussoorie Mist,Nainital Knights,2026-05-08 19:30:00+05:30,Nainital Knights
+DPL2026-03,2026-05-12,Mussoorie Hill Ground,Rishikesh Rafters,Roorkee Rockets,2026-05-12 19:30:00+05:30,Roorkee Rockets
+DPL2026-04,2026-05-16,Rishikesh Riverside Oval,Haridwar Hurricanes,Doon Dragons,2026-05-16 19:30:00+05:30,Haridwar Hurricanes
+DPL2026-05,2026-05-20,Mussoorie Hill Ground,Nainital Knights,Mussoorie Mist,2026-05-20 19:30:00+05:30,Nainital Knights
+DPL2026-06,2026-05-24,"Doon Cricket Ground, Dehradun",Roorkee Rockets,Rishikesh Rafters,2026-05-24 19:30:00+05:30,Roorkee Rockets
+DPL2026-07,2026-05-27,"Doon Cricket Ground, Dehradun",Doon Dragons,Haridwar Hurricanes,2026-05-27 19:30:00+05:30,Doon Dragons
+DPL2026-08,2026-05-31,"Doon Cricket Ground, Dehradun",Doon Dragons,Mussoorie Mist,2026-05-31 19:30:00+05:30,Doon Dragons
