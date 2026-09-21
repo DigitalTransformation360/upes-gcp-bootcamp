@@ -23,7 +23,7 @@ Model Registry as `$ME-eta-sklearn`, with two versions and a `champion` alias on
 ```mermaid
 flowchart LR
   A[(bhooklagi_$ME.orders)] --> B[features.sql<br/>the recipe]
-  B --> C[(eta_features)]
+  B --> C[(eta_training_set)]
   C --> D[train_eta.py v1 / v2]
   D --> E[gs://upes-de-$ME-clean<br/>models/eta/v1 + v2]
   E --> F[Model Registry<br/>$ME-eta-sklearn]
@@ -64,6 +64,11 @@ python -c "import sklearn, numpy; print('sklearn', sklearn.__version__, 'numpy',
 Everyone runs this, even if you finished ML 3.1. It gives the whole class **one** feature recipe
 (`features.sql`) that training, batch prediction (ML 4.3) and the pipeline (ML 4.4) all reuse.
 
+> 📛 **Why `eta_training_set` and not `eta_features`?** Because a scikit-learn model needs numbers:
+> here `area` becomes `area_idx`, everything is FLOAT64, and there is a `split` column. Day 5's
+> `eta_features` **view** keeps the human-readable columns that BigQuery ML prefers. Two shapes,
+> two names, no collision — and nothing you build today overwrites a Day 2 or Day 5 object.
+
 ```bash
 cd ~/day4
 bq --location=$REGION mk -f --dataset $PROJECT_ID:bhooklagi_$ME
@@ -72,7 +77,7 @@ bq show bhooklagi_$ME.orders >/dev/null 2>&1 || \
   bhooklagi_$ME.orders "gs://upes-de-shared/bhooklagi/orders/orders_2026-05-*.csv"
 
 cat > features.sql <<EOF
-CREATE OR REPLACE TABLE bhooklagi_$ME.eta_features AS
+CREATE OR REPLACE TABLE bhooklagi_$ME.eta_training_set AS
 SELECT
   CAST(o.order_id AS STRING)                          AS order_id,
   CAST(EXTRACT(HOUR FROM o.order_ts) AS FLOAT64)      AS hour,
@@ -97,7 +102,7 @@ EOF
 bq query --use_legacy_sql=false --location=$REGION --dry_run "$(cat features.sql)"
 bq query --use_legacy_sql=false --location=$REGION "$(cat features.sql)"
 bq query --use_legacy_sql=false --location=$REGION \
-  "SELECT split, COUNT(*) AS n FROM bhooklagi_$ME.eta_features GROUP BY split ORDER BY split"
+  "SELECT split, COUNT(*) AS n FROM bhooklagi_$ME.eta_training_set GROUP BY split ORDER BY split"
 ```
 
 ✅ **Check:** the dry run says it will process only a few MB. The last query shows three rows:
@@ -127,7 +132,7 @@ SETTINGS = {"v1": dict(max_iter=100, learning_rate=0.1),
             "v2": dict(max_iter=300, learning_rate=0.05, max_leaf_nodes=63)}
 
 bq = bigquery.Client(project=PROJECT, location="asia-south1")
-df = bq.query(f"SELECT * FROM bhooklagi_{ME}.eta_features").to_dataframe()
+df = bq.query(f"SELECT * FROM bhooklagi_{ME}.eta_training_set").to_dataframe()
 train, test = df[df.split == "train"], df[df.split == "test"]
 
 model = Pipeline([("gbr", HistGradientBoostingRegressor(

@@ -32,8 +32,8 @@ def prepare(project: str, location: str, dataset: str, features_sql: str) -> int
     bq = bigquery.Client(project=project, location=location)
     bq.query(features_sql).result()
     rows = list(bq.query(
-        f"SELECT COUNT(*) AS n FROM {dataset}.eta_features WHERE split = 'train'").result())
-    print(f"eta_features rebuilt, {rows[0].n} training rows")
+        f"SELECT COUNT(*) AS n FROM {dataset}.eta_training_set WHERE split = 'train'").result())
+    print(f"eta_training_set rebuilt, {rows[0].n} training rows")
     return int(rows[0].n)
 
 
@@ -52,7 +52,7 @@ def train(project: str, location: str, dataset: str, train_rows: int, model_type
              input_label_cols = ['delivered_min'],
              data_split_method = 'NO_SPLIT')
     AS SELECT {feature_columns}, delivered_min
-    FROM {dataset}.eta_features
+    FROM {dataset}.eta_training_set
     WHERE split = 'train'"""
     bigquery.Client(project=project, location=location).query(sql).result()
     print(f"trained {model_name} ({model_type}) on {train_rows} rows")
@@ -71,7 +71,7 @@ def evaluate_and_gate(project: str, location: str, dataset: str, model_name: str
     sql = f"""
     SELECT mean_absolute_error
     FROM ML.EVALUATE(MODEL {model_name},
-      (SELECT {feature_columns}, delivered_min FROM {dataset}.eta_features WHERE split = 'test'))"""
+      (SELECT {feature_columns}, delivered_min FROM {dataset}.eta_training_set WHERE split = 'test'))"""
     row = list(bigquery.Client(project=project, location=location).query(sql).result())[0]
     mae = float(row.mean_absolute_error)
     decision = "promote" if mae < mae_threshold else "reject"

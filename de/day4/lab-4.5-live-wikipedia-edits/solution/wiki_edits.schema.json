@@ -1,0 +1,10 @@
+[
+  {"name": "wiki",         "type": "STRING"},
+  {"name": "title",        "type": "STRING"},
+  {"name": "user",         "type": "STRING"},
+  {"name": "is_bot",       "type": "BOOLEAN"},
+  {"name": "is_minor",     "type": "BOOLEAN"},
+  {"name": "change_size",  "type": "INTEGER"},
+  {"name": "event_ts",     "type": "TIMESTAMP"},
+  {"name": "published_at", "type": "TIMESTAMP"}
+]

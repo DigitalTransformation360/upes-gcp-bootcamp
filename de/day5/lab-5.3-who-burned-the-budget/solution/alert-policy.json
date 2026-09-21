@@ -1,0 +1,19 @@
+{
+  "displayName": "BhookLagi big scan - ME_HANDLE",
+  "combiner": "OR",
+  "conditions": [{
+    "displayName": "More than 1 GiB billed in 5 minutes",
+    "conditionThreshold": {
+      "filter": "metric.type=\"bigquery.googleapis.com/query/scanned_bytes_billed\" AND resource.type=\"global\"",
+      "aggregations": [{"alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM"}],
+      "comparison": "COMPARISON_GT",
+      "thresholdValue": 1073741824,
+      "duration": "0s",
+      "trigger": {"count": 1}
+    }
+  }],
+  "documentation": {
+    "content": "Someone billed more than 1 GiB of BigQuery scans in 5 minutes. Check region-asia-south1 INFORMATION_SCHEMA.JOBS for the culprit.",
+    "mimeType": "text/markdown"
+  }
+}

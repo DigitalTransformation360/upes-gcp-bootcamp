@@ -40,7 +40,7 @@ flowchart LR
 
 ```bash
 test -s ~/day4/features.sql && echo "recipe READY" || echo "recipe MISSING"
-bq show bhooklagi_$ME.eta_features >/dev/null 2>&1 && echo "features READY" || echo "features MISSING"
+bq show bhooklagi_$ME.eta_training_set >/dev/null 2>&1 && echo "features READY" || echo "features MISSING"
 ```
 
 ## Steps
@@ -207,7 +207,7 @@ step 6.
 | Step 1 fails: `FileNotFoundError: ... features.sql` (when submitting) | You skipped ML 4.1 step 2 | Do it, then re-run step 4 |
 | `The replica workerpool0-0 exited with a non-zero status` | Code inside a component crashed | Click the red box → **Logs**: the real Python error is there |
 | Run stuck *Pending* for a long time | Many classmates' steps are waiting for quota | Wait; it runs when a slot frees up. Don't resubmit (that doubles the queue) |
-| `Unrecognized name: area_idx` in step 2 | Your `eta_features` was built by an older recipe | Re-run ML 4.1 step 2 |
+| `Unrecognized name: area_idx` in step 2 | Your `eta_training_set` was built by an older recipe | Re-run ML 4.1 step 2 |
 
 ## 🧹 Clean up
 

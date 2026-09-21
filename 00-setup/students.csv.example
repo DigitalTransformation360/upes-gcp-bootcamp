@@ -1,6 +1,9 @@
-email,me,team,captain
-student.one@example.com,r0000001,team-01,yes
-student.two@example.com,r0000002,team-01,no
-student.three@example.com,r0000003,team-01,no
-student.four@example.com,r0000004,team-02,yes
-student.five@example.com,r0000005,team-02,no
+email,me,track,team,captain
+student.one@example.com,r0000001,de,de-team-01,yes
+student.two@example.com,r0000002,de,de-team-01,no
+student.three@example.com,r0000003,de,de-team-01,no
+student.four@example.com,r0000004,de,de-team-02,yes
+student.five@example.com,r0000005,ml,ml-team-01,yes
+student.six@example.com,r0000006,ml,ml-team-01,no
+student.seven@example.com,r0000007,ml,ml-team-02,yes
+trainer.demo@example.com,trainer1,both,staff,yes

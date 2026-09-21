@@ -22,7 +22,7 @@ when training and serving prepare features differently.
 
 ```mermaid
 flowchart LR
-  A[(eta_features<br/>split = tonight)] --> B[(eta_batch_input<br/>5,200 rows)]
+  A[(eta_training_set<br/>split = tonight)] --> B[(eta_batch_input<br/>5,200 rows)]
   B --> C[Batch prediction job<br/>$ME-eta-sklearn @champion<br/>1 × n1-standard-2]
   C --> D[(predictions_… table)]
   B --> E[local_batch.py<br/>same model.joblib]
@@ -38,7 +38,7 @@ flowchart LR
 
 ```bash
 cd ~/day4
-bq show bhooklagi_$ME.eta_features >/dev/null 2>&1 && echo "features READY" || echo "features MISSING"
+bq show bhooklagi_$ME.eta_training_set >/dev/null 2>&1 && echo "features READY" || echo "features MISSING"
 test -f v1/model.joblib && test -f v2/model.joblib && echo "models READY" || echo "models MISSING"
 test -s model_id && echo "registry READY: $(cat model_id)" || echo "registry MISSING"
 ```
@@ -57,7 +57,7 @@ We do **not** write new feature code for serving. We reuse the rows `features.sq
 bq query --use_legacy_sql=false --location=$REGION \
 "CREATE OR REPLACE TABLE bhooklagi_$ME.eta_batch_input AS
  SELECT order_id, hour, day_of_week, is_match_day, item_count, amount, avg_prep_min, area_idx
- FROM bhooklagi_$ME.eta_features
+ FROM bhooklagi_$ME.eta_training_set
  WHERE split = 'tonight'"
 bq query --use_legacy_sql=false --location=$REGION \
   "SELECT COUNT(*) AS orders_tonight FROM bhooklagi_$ME.eta_batch_input"
@@ -164,7 +164,7 @@ ME, PROJECT = os.environ["ME"], os.environ["PROJECT_ID"]
 FEATURES = ["hour", "day_of_week", "is_match_day", "item_count",
             "amount", "avg_prep_min", "area_idx"]
 bq = bigquery.Client(project=PROJECT, location="asia-south1")
-test = bq.query(f"SELECT * FROM bhooklagi_{ME}.eta_features WHERE split = 'test'").to_dataframe()
+test = bq.query(f"SELECT * FROM bhooklagi_{ME}.eta_training_set WHERE split = 'test'").to_dataframe()
 model = joblib.load("v1/model.joblib")
 
 def mae(frame):
@@ -229,7 +229,7 @@ bq query --use_legacy_sql=false --location=$REGION \
         ROUND(AVG(f.delivered_min), 1) AS actual_avg_min,
         ROUND(AVG(l.eta_min), 1) AS predicted_avg_min
  FROM bhooklagi_$ME.eta_tonight_local AS l
- JOIN bhooklagi_$ME.eta_features AS f USING (order_id)"
+ JOIN bhooklagi_$ME.eta_training_set AS f USING (order_id)"
 ```
 
 ✅ **Check:** compare `final_night_mae_min` with your test MAE from ML 4.1. Final night has ~4.5× the
@@ -277,7 +277,7 @@ bq ls --max_results=1000 bhooklagi_$ME | awk '/predictions_/{print $1}' | \
   xargs -r -I{} bq rm -f -t bhooklagi_$ME.{}
 ```
 
-Keep `eta_tonight_local` and `eta_features`: ML 4.4 and ML 5.3 use them. A batch job leaves nothing
+Keep `eta_tonight_local` and `eta_training_set`: ML 4.4 and ML 5.3 use them. A batch job leaves nothing
 running once it finishes. That's the point.
 
 ✅ **Check:** `bq ls bhooklagi_$ME` no longer lists `eta_batch_input` or any `predictions_` table.
