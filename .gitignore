@@ -1,0 +1,33 @@
+# --- Not for a public repo -------------------------------------------------
+# Internal client call recording transcripts (private conversation, real names).
+call-2026-09-17/
+# Google's Professional ML Engineer exam guide: Google's copyright, not ours to
+# republish. PROGRAM.md §7 rule 5. The guides link to the official page instead.
+research/pmle-exam-guide-*
+
+# Real student roster: personal email addresses. Never commit it.
+labs/00-setup/students.csv
+*.roster.csv
+
+# --- Regenerable build output ----------------------------------------------
+# Slide PNGs: 110 MB, rebuilt by decks/build/render.ps1 whenever you need them.
+decks/previews/
+# Intermediate and superseded .pptx. The shipping decks are decks/out/*.pptx.
+decks/out/_raw/
+decks/out/_superseded/
+decks/build/specs/_archive/
+
+node_modules/
+
+# --- Python / notebooks ----------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# --- OS / editor noise -----------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+~$*
