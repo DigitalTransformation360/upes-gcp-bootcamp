@@ -1,0 +1,13 @@
+# Example for roll number r0000001. Generate YOUR four lines in Cloud Shell (README Step 4):
+#   cat <<EOF
+#   defaultProject: $PROJECT_ID
+#   defaultLocation: $REGION
+#   defaultDataset: bhooklagi_$ME
+#   defaultAssertionDataset: bhooklagi_$ME
+#   EOF
+# Keep the dataformCoreVersion line your workspace created on "Initialize workspace".
+defaultProject: upes-de-lab-2026
+defaultLocation: asia-south1
+defaultDataset: bhooklagi_r0000001
+defaultAssertionDataset: bhooklagi_r0000001
+dataformCoreVersion: 3.0.0

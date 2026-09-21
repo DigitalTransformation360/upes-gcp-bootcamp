@@ -1,0 +1,15 @@
+config {
+  type: "view",
+  description: "One row per order, with the order date in Indian time."
+}
+
+SELECT
+  order_id,
+  DATE(order_ts, "Asia/Kolkata") AS order_date,
+  area,
+  restaurant_id,
+  amount,
+  payment_method,
+  is_late,
+  rating
+FROM ${ref("orders_clean")}

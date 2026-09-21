@@ -1,0 +1,401 @@
+rider_id,name,phone,vehicle,zone,joined_on,rating
+D0001,Rohan Semwal,9478452510,ev-scooter,Bidholi,2026-02-20,4.64
+D0002,Priya Nautiyal,9984550592,bike,Dalanwala,2024-01-02,4.28
+D0003,Shreya Nautiyal,9392724712,bike,Race Course,2025-10-16,4.01
+D0004,Harsh Nautiyal,9473446819,bike,Clement Town,2025-07-06,4.57
+D0005,Kabir Joshi,9800695210,cycle,Race Course,2025-10-02,4.51
+D0006,Vivaan Sharma,8508167429,cycle,Race Course,2025-09-06,3.89
+D0007,Riya Bisht,7742193594,bike,Prem Nagar,2024-01-22,4.85
+D0008,Diya Bisht,8475292815,ev-scooter,Sahastradhara Road,2025-10-11,4.79
+D0009,Sneha Rawat,9190036829,ev-scooter,ISBT,2026-05-11,4.31
+D0010,Devansh Kumar,9252277642,ev-scooter,Jakhan,2024-07-19,4.11
+D0011,Sanya Rana,8187622420,ev-scooter,Ballupur,2026-02-14,3.93
+D0012,Saanvi Gupta,7667234905,ev-scooter,Race Course,2024-02-27,4.6
+D0013,Tarun Dobhal,7323182671,ev-scooter,Prem Nagar,2026-04-02,3.96
+D0014,Yash Rana,8733506759,bike,Patel Nagar,2025-12-17,4.61
+D0015,Neha Uniyal,9303290955,bike,Dalanwala,2026-06-13,4.85
+D0016,Simran Negi,7471774375,ev-scooter,Sahastradhara Road,2026-09-25,4.42
+D0017,Pooja Uniyal,9969157824,bike,Rajpur Road,2025-04-17,4.74
+D0018,Diya Kumar,8319275403,ev-scooter,Rajpur Road,2026-06-27,3.88
+D0019,Rahul Chauhan,7291027084,bike,Patel Nagar,2025-08-18,4.51
+D0020,Ishaan Sharma,9576653171,ev-scooter,Sahastradhara Road,2026-06-21,4.64
+D0021,Ananya Bisht,9458370836,ev-scooter,ISBT,2024-08-23,4
+D0022,Aadhya Nautiyal,8133094602,bike,Ballupur,2025-06-06,4.2
+D0023,Neha Verma,9746774207,ev-scooter,Clock Tower,2025-04-15,4.87
+D0024,Aadhya Bisht,8549394609,cycle,ISBT,2025-11-25,4.11
+D0025,Pooja Rawat,8755882546,ev-scooter,Dalanwala,2025-05-09,4.74
+D0026,Sneha Verma,8790653470,bike,Sahastradhara Road,2024-07-01,4.73
+D0027,Harsh Chauhan,7401698909,bike,Bidholi,2025-07-26,4.33
+D0028,Nikita Rawat,8468028739,bike,Bidholi,2025-07-21,4.85
+D0029,Ankit Kandwal,9231777117,bike,Rajpur Road,2025-12-16,3.91
+D0030,Ankit Rana,9111149309,bike,Prem Nagar,2024-01-28,3.91
+D0031,Sneha Semwal,9682706301,cycle,Race Course,2024-09-19,3.88
+D0032,Varun Bhatt,7335931416,ev-scooter,Prem Nagar,2024-02-25,4.45
+D0033,Shreya Chauhan,8711138745,bike,Ballupur,2024-07-26,4.46
+D0034,Vivaan Gupta,7495478503,ev-scooter,Bidholi,2025-11-18,4.94
+D0035,Ayush Panwar,8473010403,ev-scooter,Race Course,2024-09-10,4.78
+D0036,Meera Verma,9918309638,bike,Clement Town,2024-05-05,4.79
+D0037,Ankit Kumar,8265443714,bike,Race Course,2026-12-28,4.14
+D0038,Saanvi Verma,7998243677,bike,Jakhan,2025-07-24,4.93
+D0039,Shreya Nautiyal,9868457290,bike,Sahastradhara Road,2024-04-20,4.75
+D0040,Neha Gupta,8845186941,ev-scooter,Patel Nagar,2026-10-17,4.45
+D0041,Arjun Kumar,7745129301,ev-scooter,Sahastradhara Road,2024-07-21,4.13
+D0042,Neha Singh,9192183475,bike,Prem Nagar,2024-06-03,4.15
+D0043,Sahil Rawat,9943439259,ev-scooter,Jakhan,2024-01-23,4.34
+D0044,Kabir Kandwal,9352860358,cycle,Rajpur Road,2025-01-01,4.76
+D0045,Nikita Semwal,8230278719,bike,Bidholi,2024-05-24,3.98
+D0046,Ritika Bisht,8110297126,bike,Bidholi,2024-06-13,4.06
+D0047,Pooja Bisht,8603918920,bike,Clement Town,2026-04-18,3.83
+D0048,Rahul Panwar,9954608588,bike,Jakhan,2026-12-24,3.91
+D0049,Devansh Panwar,8115918150,cycle,Clock Tower,2026-01-21,3.92
+D0050,Payal Panwar,9676963092,cycle,Jakhan,2024-02-13,4.84
+D0051,Yash Rawat,9445167116,bike,Sahastradhara Road,2025-11-28,3.95
+D0052,Yash Bisht,9736244438,ev-scooter,Sahastradhara Road,2024-12-14,4.5
+D0053,Rohan Gupta,8728705022,bike,Ballupur,2024-09-15,3.89
+D0054,Arjun Bisht,8390145446,bike,Jakhan,2026-12-24,4.53
+D0055,Ayush Kumar,8253133357,bike,Clock Tower,2024-01-08,3.89
+D0056,Ankit Thapa,9176779821,bike,Clement Town,2026-10-23,4.42
+D0057,Aadhya Uniyal,8310146024,bike,Rajpur Road,2026-12-05,4.96
+D0058,Gaurav Agarwal,7578539114,bike,Jakhan,2024-08-25,4.12
+D0059,Arjun Kandwal,9607146699,bike,Jakhan,2026-01-13,4.18
+D0060,Aarav Joshi,9928017986,bike,Patel Nagar,2024-10-24,4.63
+D0061,Devansh Verma,8572667816,bike,Prem Nagar,2026-10-14,4.18
+D0062,Kabir Sharma,9805804395,ev-scooter,ISBT,2026-09-22,4.95
+D0063,Shreya Rana,8864808410,bike,Sahastradhara Road,2026-10-02,4.2
+D0064,Ayush Bisht,7983535600,bike,Bidholi,2025-11-14,4.49
+D0065,Kabir Gupta,8917934967,bike,Dalanwala,2025-07-28,4.49
+D0066,Manav Bhatt,8586965619,bike,Ballupur,2026-03-21,4.16
+D0067,Tanvi Joshi,9392153222,bike,Rajpur Road,2025-10-10,4.33
+D0068,Ankit Dobhal,8209919960,bike,Clement Town,2024-02-14,4.25
+D0069,Shreya Agarwal,8481555720,bike,ISBT,2024-10-17,4.11
+D0070,Krishna Gupta,7659928620,bike,Prem Nagar,2024-04-11,4.06
+D0071,Shreya Uniyal,7647188469,cycle,Prem Nagar,2024-06-10,4.19
+D0072,Ankit Dobhal,9201044063,bike,Clock Tower,2024-02-10,3.95
+D0073,Isha Bisht,9443985127,ev-scooter,Bidholi,2024-07-04,4.77
+D0074,Rahul Dobhal,8890072989,cycle,Prem Nagar,2026-12-25,4.79
+D0075,Simran Gupta,9506021744,cycle,Sahastradhara Road,2024-01-27,4.41
+D0076,Sanya Semwal,7486093412,bike,ISBT,2026-12-08,4.17
+D0077,Yash Kumar,9229719763,cycle,ISBT,2025-02-27,4.29
+D0078,Sneha Kandwal,7733188783,ev-scooter,Dalanwala,2024-05-20,3.92
+D0079,Saanvi Gupta,7925937586,cycle,Sahastradhara Road,2026-08-18,4.54
+D0080,Aarav Bhatt,7907978411,ev-scooter,Bidholi,2026-03-19,4.91
+D0081,Sanya Kandwal,7342043119,bike,Rajpur Road,2025-04-04,3.86
+D0082,Meera Panwar,8871401061,bike,ISBT,2026-08-11,4.08
+D0083,Priya Sharma,8306006881,ev-scooter,Rajpur Road,2025-10-11,4.2
+D0084,Rohan Sharma,7614385376,bike,Clock Tower,2026-08-23,4.96
+D0085,Gaurav Chauhan,7874311400,ev-scooter,Patel Nagar,2025-05-28,4.49
+D0086,Shreya Dobhal,9123676214,bike,Clock Tower,2026-06-16,4.32
+D0087,Reyansh Rana,8720291504,ev-scooter,Ballupur,2026-08-12,3.98
+D0088,Riya Bhatt,9238972495,ev-scooter,Ballupur,2024-03-25,4.67
+D0089,Ritika Chauhan,8835832709,bike,Dalanwala,2024-01-27,4.62
+D0090,Meera Uniyal,9760254989,cycle,Sahastradhara Road,2025-08-18,3.89
+D0091,Rohan Panwar,9442296047,ev-scooter,Patel Nagar,2024-10-07,4.27
+D0092,Ritika Bisht,9159367810,bike,Rajpur Road,2026-08-26,3.83
+D0093,Diya Joshi,8312782166,bike,Clement Town,2026-07-13,4.45
+D0094,Ritika Negi,9667361456,bike,Dalanwala,2024-07-27,4.06
+D0095,Kabir Panwar,8749901791,bike,Prem Nagar,2025-02-18,4.78
+D0096,Sanya Verma,9877683713,bike,Sahastradhara Road,2024-04-14,4.58
+D0097,Vivaan Chauhan,9541933558,cycle,Clement Town,2024-04-20,4.56
+D0098,Riya Panwar,9130779616,ev-scooter,Jakhan,2024-12-12,4.26
+D0099,Ananya Verma,9438783971,cycle,Patel Nagar,2026-09-09,4.05
+D0100,Rohan Negi,9711797070,bike,Clock Tower,2026-12-15,4.25
+D0101,Yash Panwar,9404027784,cycle,Clement Town,2024-06-03,4.49
+D0102,Riya Joshi,9144727518,ev-scooter,Jakhan,2026-05-28,4.34
+D0103,Aditya Singh,7584358287,bike,Patel Nagar,2024-09-11,4.74
+D0104,Simran Gupta,9230189156,ev-scooter,Rajpur Road,2024-08-28,4.76
+D0105,Priya Dobhal,9156133708,ev-scooter,Clock Tower,2026-03-25,4.54
+D0106,Saanvi Sharma,7895378013,ev-scooter,Dalanwala,2025-03-19,4
+D0107,Ishaan Rawat,8864828684,ev-scooter,Jakhan,2024-11-08,4.44
+D0108,Neha Agarwal,8548095765,bike,Clock Tower,2026-08-02,4.81
+D0109,Arjun Singh,8635421236,bike,ISBT,2025-07-02,4.67
+D0110,Aadhya Bisht,9364634327,cycle,Clock Tower,2025-01-13,4.39
+D0111,Priya Kandwal,8333203943,bike,Sahastradhara Road,2024-02-24,3.96
+D0112,Devansh Bisht,9703400843,bike,Clement Town,2026-03-19,4.77
+D0113,Aarav Uniyal,9809906817,bike,Patel Nagar,2024-05-20,3.93
+D0114,Sneha Verma,9352022012,bike,Prem Nagar,2025-07-18,4.44
+D0115,Sahil Gupta,7605688505,bike,Ballupur,2026-06-07,4.81
+D0116,Shreya Bhatt,8385381548,bike,Patel Nagar,2026-03-12,4.18
+D0117,Arjun Verma,8686383580,bike,Rajpur Road,2024-12-28,4.55
+D0118,Shreya Nautiyal,8687179573,bike,Dalanwala,2026-02-18,4.87
+D0119,Kabir Agarwal,9475120911,ev-scooter,Patel Nagar,2024-11-21,4.13
+D0120,Krishna Dobhal,8604552476,cycle,Rajpur Road,2024-08-06,4.97
+D0121,Sahil Uniyal,9218839961,bike,Patel Nagar,2026-08-10,4.71
+D0122,Ritika Singh,9325561432,bike,Jakhan,2025-05-01,3.82
+D0123,Gaurav Sharma,8978030572,cycle,Sahastradhara Road,2026-09-10,4.21
+D0124,Pooja Thapa,9814442592,ev-scooter,Dalanwala,2025-04-22,4.8
+D0125,Priya Kandwal,7742042162,bike,Rajpur Road,2026-09-25,3.89
+D0126,Yash Gupta,9982691628,ev-scooter,Jakhan,2025-11-23,4.78
+D0127,Payal Joshi,9574809223,bike,Jakhan,2025-01-06,4.9
+D0128,Nisha Bisht,9795439827,bike,Dalanwala,2026-01-27,4.34
+D0129,Krishna Uniyal,7257444628,bike,Jakhan,2025-12-25,4.06
+D0130,Kabir Nautiyal,9755698189,cycle,ISBT,2024-04-21,4.88
+D0131,Ankit Chauhan,9761810077,bike,Dalanwala,2025-04-15,4.81
+D0132,Devansh Agarwal,7251298853,bike,Bidholi,2024-04-22,4.09
+D0133,Ishaan Agarwal,8238716914,bike,Clement Town,2026-09-21,3.91
+D0134,Reyansh Gupta,7877847725,bike,Race Course,2025-02-27,4.55
+D0135,Rohan Thapa,7489051566,bike,Sahastradhara Road,2026-04-18,4.63
+D0136,Simran Negi,7616910453,bike,Prem Nagar,2026-10-18,4.6
+D0137,Pooja Dobhal,7939475017,cycle,Jakhan,2026-05-18,4.09
+D0138,Ritika Bisht,9695505597,ev-scooter,Clock Tower,2025-02-13,3.97
+D0139,Tanvi Verma,8525010089,bike,Bidholi,2024-09-21,4.19
+D0140,Payal Kumar,8525311297,cycle,Clement Town,2026-09-21,4.38
+D0141,Priya Semwal,8986284562,bike,Ballupur,2025-10-15,4.31
+D0142,Rohan Kumar,8826362650,bike,Clock Tower,2025-10-22,4.92
+D0143,Gaurav Verma,7860515101,ev-scooter,Patel Nagar,2024-05-13,3.97
+D0144,Rohan Singh,8126998956,ev-scooter,Clock Tower,2024-09-22,4.04
+D0145,Diya Uniyal,7572804834,bike,Jakhan,2025-02-01,4.27
+D0146,Sneha Bisht,9419375717,bike,Ballupur,2024-01-27,4.68
+D0147,Sanya Uniyal,7553829121,bike,Race Course,2024-02-24,4.61
+D0148,Shreya Bhatt,7186514552,bike,Ballupur,2024-12-22,4.84
+D0149,Gaurav Bisht,9856961922,ev-scooter,ISBT,2024-07-10,4.14
+D0150,Vivaan Gupta,8443383740,bike,Dalanwala,2024-04-10,4.62
+D0151,Kabir Kumar,8493184458,bike,Prem Nagar,2025-02-23,4.23
+D0152,Harsh Thapa,9263194988,bike,Clement Town,2026-12-09,4.38
+D0153,Aditya Negi,7376403179,bike,Ballupur,2026-08-15,3.92
+D0154,Saanvi Joshi,8979032073,bike,Prem Nagar,2026-01-02,4.71
+D0155,Arjun Negi,9470670127,bike,Rajpur Road,2025-11-16,4.84
+D0156,Kritika Sharma,9430901323,bike,Patel Nagar,2026-11-23,4.53
+D0157,Krishna Verma,8465837350,ev-scooter,Dalanwala,2024-11-19,4.44
+D0158,Aditya Kandwal,9864142173,ev-scooter,Rajpur Road,2026-06-23,4.79
+D0159,Vivaan Singh,9925836132,ev-scooter,Jakhan,2026-07-14,4.27
+D0160,Sneha Kumar,9724837272,bike,Ballupur,2025-06-10,4.82
+D0161,Meera Uniyal,8639713823,bike,Sahastradhara Road,2025-08-23,4.57
+D0162,Simran Kumar,7345372879,bike,Bidholi,2024-07-07,4.32
+D0163,Yash Bisht,8547780796,cycle,Prem Nagar,2024-01-28,4.12
+D0164,Nisha Nautiyal,7131353357,bike,Race Course,2024-04-02,4.6
+D0165,Priya Uniyal,9441560445,ev-scooter,ISBT,2026-05-01,3.91
+D0166,Harsh Dobhal,7805533883,bike,Dalanwala,2025-12-13,4.94
+D0167,Yash Bhatt,8998302684,bike,Prem Nagar,2026-10-03,4.99
+D0168,Varun Panwar,9543848537,ev-scooter,Bidholi,2025-06-25,3.92
+D0169,Vivaan Thapa,7231732588,ev-scooter,Dalanwala,2026-08-16,4.96
+D0170,Pooja Singh,9265715701,bike,Rajpur Road,2025-11-04,4.61
+D0171,Riya Thapa,9157319374,ev-scooter,Patel Nagar,2026-08-06,4.03
+D0172,Sneha Gupta,8998217978,bike,Race Course,2024-11-21,4.28
+D0173,Sneha Dobhal,8906027182,ev-scooter,Ballupur,2026-04-10,4.15
+D0174,Devansh Kumar,7954813810,cycle,Clement Town,2024-10-23,4.92
+D0175,Sahil Verma,8955774340,ev-scooter,Clement Town,2026-09-27,3.92
+D0176,Varun Semwal,7508153471,ev-scooter,Patel Nagar,2024-09-25,4.4
+D0177,Sahil Sharma,8703948514,bike,Bidholi,2026-01-02,4.34
+D0178,Simran Rana,9570786023,bike,Prem Nagar,2025-01-03,4.96
+D0179,Reyansh Agarwal,8101348045,ev-scooter,Rajpur Road,2024-07-24,3.97
+D0180,Sneha Uniyal,9488642482,bike,Patel Nagar,2026-02-24,3.83
+D0181,Manav Dobhal,7623695947,cycle,Bidholi,2024-09-05,4.12
+D0182,Nikita Dobhal,9729394963,bike,Prem Nagar,2024-03-02,3.91
+D0183,Aarav Semwal,7860663439,ev-scooter,Race Course,2024-12-10,3.85
+D0184,Manav Panwar,9209700714,bike,Bidholi,2024-06-24,4.73
+D0185,Kritika Thapa,9357735858,bike,Clock Tower,2026-07-02,3.93
+D0186,Ishaan Dobhal,7163504397,ev-scooter,Prem Nagar,2025-02-08,4.63
+D0187,Yash Rana,7126441494,bike,Bidholi,2026-09-14,4.47
+D0188,Ritika Joshi,8566144284,ev-scooter,Clement Town,2026-07-04,4.17
+D0189,Krishna Gupta,9431201814,bike,Patel Nagar,2024-06-05,4.72
+D0190,Meera Dobhal,7187948384,bike,Jakhan,2024-09-22,3.83
+D0191,Kabir Joshi,7695835703,bike,ISBT,2024-07-11,4.76
+D0192,Aadhya Singh,7313449031,bike,Jakhan,2025-05-18,4.5
+D0193,Sahil Gupta,8645441821,ev-scooter,Ballupur,2026-05-17,4.23
+D0194,Manav Rana,7174698502,ev-scooter,Dalanwala,2024-12-07,5
+D0195,Arjun Verma,9184365734,ev-scooter,Clock Tower,2026-11-05,4.22
+D0196,Diya Panwar,9143078812,bike,Ballupur,2025-02-26,4.74
+D0197,Tarun Kumar,7810723858,bike,Bidholi,2026-05-12,3.88
+D0198,Simran Semwal,9892032789,bike,Dalanwala,2024-07-09,4.73
+D0199,Sanya Agarwal,8348562684,bike,Sahastradhara Road,2026-04-10,4.93
+D0200,Simran Verma,9178741707,bike,Bidholi,2026-10-22,4.6
+D0201,Kritika Joshi,9499697766,bike,Race Course,2024-11-23,4.95
+D0202,Sanya Kandwal,9941592615,bike,Clock Tower,2026-07-28,4.76
+D0203,Nisha Panwar,7637517248,bike,Dalanwala,2026-09-03,4.17
+D0204,Riya Bhatt,7378719221,ev-scooter,Clement Town,2024-10-11,4.33
+D0205,Ishaan Negi,9946082482,bike,Jakhan,2024-01-10,4.27
+D0206,Ishaan Kandwal,9610534928,bike,ISBT,2026-05-03,4.51
+D0207,Diya Panwar,9556552639,ev-scooter,Race Course,2025-01-10,4.46
+D0208,Shreya Gupta,7897953719,bike,Clement Town,2026-11-25,3.82
+D0209,Sanya Thapa,9612960052,bike,Rajpur Road,2026-05-23,4.96
+D0210,Payal Dobhal,7632840599,bike,Sahastradhara Road,2024-03-17,3.8
+D0211,Vivaan Nautiyal,9134776421,bike,Clock Tower,2024-12-27,4.81
+D0212,Riya Nautiyal,9110441216,ev-scooter,Sahastradhara Road,2024-12-01,4.82
+D0213,Vivaan Rana,9211846636,bike,Patel Nagar,2025-01-19,4.98
+D0214,Ritika Singh,8453181531,bike,Clock Tower,2024-06-10,4.72
+D0215,Sahil Negi,9461499461,bike,ISBT,2025-06-02,4.64
+D0216,Sneha Bisht,7580708640,bike,Sahastradhara Road,2024-02-06,4.35
+D0217,Payal Nautiyal,8212974166,ev-scooter,Clement Town,2024-01-13,4.32
+D0218,Sahil Thapa,9843222652,bike,Patel Nagar,2026-06-25,4.02
+D0219,Sanya Singh,9545232455,ev-scooter,Patel Nagar,2025-04-25,4.72
+D0220,Sanya Uniyal,8420816773,bike,Ballupur,2024-08-18,4.33
+D0221,Shreya Kumar,7517694748,bike,Dalanwala,2024-10-11,4.39
+D0222,Meera Sharma,7208469170,ev-scooter,Bidholi,2026-06-07,4.54
+D0223,Tanvi Dobhal,7203865273,ev-scooter,Clement Town,2024-09-04,3.87
+D0224,Kabir Thapa,8155686691,ev-scooter,Race Course,2026-07-02,4.23
+D0225,Riya Negi,8124273440,bike,Dalanwala,2024-01-07,4.36
+D0226,Diya Singh,9561279589,bike,Prem Nagar,2025-02-10,4.05
+D0227,Reyansh Rawat,9205237598,bike,ISBT,2025-12-12,3.86
+D0228,Neha Chauhan,7700128246,bike,ISBT,2024-10-14,4.29
+D0229,Devansh Panwar,7435302577,bike,Clement Town,2026-09-01,4.51
+D0230,Rahul Negi,8720157847,bike,Jakhan,2024-08-12,4.61
+D0231,Tarun Negi,9710112771,bike,Dalanwala,2025-05-13,4.67
+D0232,Ishaan Agarwal,7249771814,bike,Clement Town,2026-08-28,4.89
+D0233,Gaurav Joshi,9961626803,bike,Race Course,2025-06-06,4.9
+D0234,Kritika Agarwal,9909343195,bike,Prem Nagar,2024-05-01,4.54
+D0235,Aditya Chauhan,7612363446,ev-scooter,Sahastradhara Road,2026-02-04,4.5
+D0236,Rahul Nautiyal,9591015940,bike,Patel Nagar,2026-12-11,3.99
+D0237,Nikita Gupta,7114168586,cycle,Prem Nagar,2026-03-17,4.11
+D0238,Aadhya Chauhan,8836053181,bike,Clock Tower,2025-07-21,4.74
+D0239,Rahul Dobhal,8254946642,cycle,Ballupur,2024-07-15,4.43
+D0240,Rahul Rawat,8993780778,bike,Race Course,2024-09-23,4.56
+D0241,Yash Chauhan,7299979682,bike,Clock Tower,2025-11-07,4.79
+D0242,Rahul Negi,9392830066,cycle,Jakhan,2024-01-11,3.9
+D0243,Nisha Joshi,8429994181,bike,Bidholi,2026-09-23,3.98
+D0244,Simran Singh,9260821853,bike,Ballupur,2024-08-13,4.12
+D0245,Kritika Agarwal,9142299373,bike,Race Course,2026-02-07,4.07
+D0246,Payal Bhatt,9748715342,ev-scooter,Jakhan,2026-01-16,4.69
+D0247,Saanvi Bhatt,7498590359,bike,Sahastradhara Road,2025-01-19,4.95
+D0248,Manav Joshi,9877645068,ev-scooter,Rajpur Road,2025-11-14,4.77
+D0249,Meera Negi,8667535513,ev-scooter,Race Course,2024-03-06,4.1
+D0250,Ayush Verma,7890108842,ev-scooter,Clement Town,2026-01-14,4.84
+D0251,Yash Verma,9526785536,ev-scooter,Patel Nagar,2025-06-22,4.05
+D0252,Ananya Sharma,9883307656,bike,Dalanwala,2026-10-17,4.11
+D0253,Ankit Negi,7873591040,ev-scooter,Jakhan,2025-10-09,4.86
+D0254,Isha Thapa,8755653629,ev-scooter,Jakhan,2025-10-09,4.29
+D0255,Sanya Verma,9784006829,bike,Ballupur,2024-09-12,4.77
+D0256,Ishaan Singh,8802875045,bike,ISBT,2025-05-13,4.1
+D0257,Diya Gupta,7163842470,bike,Prem Nagar,2025-07-03,4.93
+D0258,Nisha Gupta,7639134067,bike,Bidholi,2026-04-18,4.05
+D0259,Payal Verma,8494041696,bike,Rajpur Road,2025-01-07,3.81
+D0260,Tarun Rana,8384211201,ev-scooter,Sahastradhara Road,2026-04-02,4.43
+D0261,Vivaan Verma,8690155672,ev-scooter,Dalanwala,2024-08-07,4.95
+D0262,Aadhya Uniyal,7842272539,cycle,Bidholi,2026-09-18,4.83
+D0263,Vivaan Bhatt,8705396837,ev-scooter,Prem Nagar,2024-12-14,4.26
+D0264,Ishaan Gupta,8971411152,bike,Prem Nagar,2024-12-04,4.78
+D0265,Vivaan Verma,7797312263,ev-scooter,Race Course,2025-12-09,4.25
+D0266,Neha Sharma,8146088458,ev-scooter,Ballupur,2025-09-28,4.39
+D0267,Payal Singh,8922568447,bike,Race Course,2025-06-16,4.74
+D0268,Reyansh Semwal,7821888881,bike,Prem Nagar,2025-07-08,4.47
+D0269,Priya Uniyal,8450817566,ev-scooter,Prem Nagar,2025-06-02,4.59
+D0270,Riya Nautiyal,7277630708,ev-scooter,Bidholi,2024-04-05,4.33
+D0271,Sahil Thapa,8744848849,bike,Bidholi,2024-09-25,4.32
+D0272,Manav Kandwal,9199262897,bike,Dalanwala,2025-06-06,4.03
+D0273,Diya Chauhan,8332088393,bike,ISBT,2026-04-11,3.99
+D0274,Tanvi Singh,9863555023,bike,Clock Tower,2026-06-02,4.05
+D0275,Varun Chauhan,9756326484,bike,Clement Town,2026-08-01,4.97
+D0276,Ayush Dobhal,8626688661,ev-scooter,Dalanwala,2024-07-20,4.56
+D0277,Gaurav Kumar,7723999388,ev-scooter,Patel Nagar,2026-12-02,3.89
+D0278,Saanvi Negi,9826958541,ev-scooter,Prem Nagar,2026-07-01,4.25
+D0279,Manav Thapa,9418472988,ev-scooter,Clement Town,2025-08-24,4.24
+D0280,Tanvi Semwal,9976132989,ev-scooter,Prem Nagar,2025-05-15,4.13
+D0281,Harsh Kandwal,9909417230,bike,Dalanwala,2024-05-09,4.21
+D0282,Pooja Bisht,7206518821,bike,Rajpur Road,2025-10-13,4.09
+D0283,Nisha Kandwal,8762432395,bike,Race Course,2024-09-06,4.81
+D0284,Sanya Kumar,8124430325,bike,ISBT,2024-07-04,4.17
+D0285,Vivaan Rana,8916059310,bike,Jakhan,2024-02-17,4.14
+D0286,Gaurav Kumar,7263922403,ev-scooter,Rajpur Road,2026-05-03,4.45
+D0287,Aarav Bhatt,9220621766,bike,Ballupur,2026-10-16,4.95
+D0288,Diya Kandwal,9391740775,bike,Sahastradhara Road,2026-01-27,4.88
+D0289,Saanvi Dobhal,9232023428,bike,Rajpur Road,2024-01-06,3.9
+D0290,Aditya Chauhan,9939796606,bike,Clock Tower,2026-12-14,4.36
+D0291,Sanya Rawat,9346704249,ev-scooter,Dalanwala,2024-06-04,4.42
+D0292,Pooja Uniyal,9712490379,bike,Jakhan,2026-09-05,3.94
+D0293,Simran Bhatt,9690898044,ev-scooter,Clement Town,2026-08-13,3.89
+D0294,Riya Kandwal,9682471207,bike,Bidholi,2024-12-15,4.24
+D0295,Priya Kandwal,9395394016,bike,Clement Town,2024-03-15,4.65
+D0296,Ankit Agarwal,9488546217,ev-scooter,Jakhan,2025-11-24,3.88
+D0297,Rohan Semwal,9602510909,bike,Prem Nagar,2025-10-03,3.81
+D0298,Yash Nautiyal,8566737592,bike,Ballupur,2024-12-18,4.29
+D0299,Ayush Joshi,9906809000,ev-scooter,Jakhan,2025-04-24,4.77
+D0300,Nisha Verma,9651740737,bike,Prem Nagar,2024-02-24,4.24
+D0301,Manav Bhatt,7921971776,bike,ISBT,2026-08-06,4.09
+D0302,Ananya Negi,8920867622,bike,Prem Nagar,2026-03-17,4.49
+D0303,Ritika Dobhal,9774825749,bike,Dalanwala,2024-11-01,4.67
+D0304,Nikita Joshi,8849788809,ev-scooter,Jakhan,2026-01-01,3.89
+D0305,Kritika Agarwal,8660261442,cycle,Jakhan,2025-09-24,4.4
+D0306,Payal Thapa,9694638188,bike,Sahastradhara Road,2025-02-04,4.21
+D0307,Saanvi Singh,9907222573,bike,Jakhan,2026-12-18,4.91
+D0308,Ananya Joshi,9264837168,ev-scooter,Ballupur,2025-06-19,4.83
+D0309,Ayush Thapa,7512174834,bike,Prem Nagar,2024-06-26,3.97
+D0310,Tarun Rana,8877406997,bike,Patel Nagar,2024-01-01,3.97
+D0311,Reyansh Sharma,8558019067,ev-scooter,ISBT,2026-11-03,4.99
+D0312,Tanvi Thapa,8664736413,ev-scooter,Rajpur Road,2025-05-09,4.81
+D0313,Isha Thapa,7634192049,bike,Prem Nagar,2024-04-14,4.84
+D0314,Tarun Singh,9634920579,ev-scooter,Rajpur Road,2026-04-19,4.49
+D0315,Reyansh Sharma,9158325802,bike,Dalanwala,2024-08-09,4.09
+D0316,Aditya Thapa,8166519133,bike,Dalanwala,2026-11-28,4.42
+D0317,Sahil Singh,9341228573,ev-scooter,Clement Town,2024-10-09,4.87
+D0318,Nisha Negi,8996618143,ev-scooter,Prem Nagar,2025-09-11,4.96
+D0319,Neha Thapa,9334980828,ev-scooter,Prem Nagar,2025-07-01,4.86
+D0320,Devansh Agarwal,9887471361,bike,Rajpur Road,2024-03-09,4.92
+D0321,Priya Uniyal,8687110485,cycle,Bidholi,2025-11-24,4.87
+D0322,Aarav Semwal,8248811320,bike,ISBT,2024-11-12,4.24
+D0323,Tanvi Dobhal,7416699901,ev-scooter,Bidholi,2024-06-08,4.75
+D0324,Reyansh Singh,9543980978,bike,Prem Nagar,2026-04-23,3.99
+D0325,Tarun Kandwal,7496759915,bike,Sahastradhara Road,2024-12-25,4.28
+D0326,Riya Negi,9956762389,bike,Clement Town,2024-02-23,4.96
+D0327,Yash Agarwal,8603278532,bike,Rajpur Road,2024-12-06,3.87
+D0328,Saanvi Sharma,8981853618,bike,Jakhan,2025-04-07,4.04
+D0329,Aadhya Chauhan,7157874285,ev-scooter,Prem Nagar,2024-05-20,4.09
+D0330,Sahil Kumar,9710136805,cycle,Bidholi,2024-12-26,4.78
+D0331,Varun Thapa,9405707832,ev-scooter,Patel Nagar,2025-03-27,4.75
+D0332,Varun Uniyal,8937949663,ev-scooter,Jakhan,2025-04-08,4.57
+D0333,Vivaan Panwar,7571264958,ev-scooter,Rajpur Road,2025-07-20,4.02
+D0334,Meera Sharma,9639288924,bike,Sahastradhara Road,2026-09-10,4.63
+D0335,Ankit Negi,8542989968,bike,Patel Nagar,2025-01-19,4.76
+D0336,Tarun Rana,9255866305,ev-scooter,Ballupur,2024-03-01,4.66
+D0337,Varun Uniyal,8344377168,bike,Prem Nagar,2026-03-16,4.72
+D0338,Saanvi Agarwal,8521477214,ev-scooter,ISBT,2025-06-06,4.18
+D0339,Isha Negi,7553631793,bike,Clock Tower,2026-01-18,4.14
+D0340,Gaurav Semwal,9235704142,ev-scooter,Sahastradhara Road,2025-09-03,4.76
+D0341,Priya Panwar,7348603846,ev-scooter,Jakhan,2024-09-07,4.24
+D0342,Meera Bisht,9842014230,ev-scooter,Rajpur Road,2024-11-23,4.04
+D0343,Varun Gupta,9204595966,ev-scooter,Clock Tower,2025-11-25,4.13
+D0344,Pooja Semwal,9998407393,bike,ISBT,2024-01-10,3.9
+D0345,Saanvi Bisht,9226639694,cycle,ISBT,2025-10-08,4.72
+D0346,Varun Negi,9858050948,bike,Prem Nagar,2025-10-13,4.46
+D0347,Rohan Nautiyal,9742031262,bike,Sahastradhara Road,2026-03-26,4.06
+D0348,Ayush Sharma,9485858721,bike,Race Course,2025-05-12,4.5
+D0349,Neha Rawat,9779444625,ev-scooter,Clock Tower,2026-08-10,4.53
+D0350,Ayush Uniyal,9496765266,bike,ISBT,2025-01-03,4.8
+D0351,Isha Nautiyal,7179476392,cycle,Dalanwala,2025-08-28,4.04
+D0352,Manav Chauhan,9223979322,bike,Clement Town,2025-06-07,4.91
+D0353,Manav Panwar,8308383723,bike,Prem Nagar,2024-01-22,4.51
+D0354,Varun Bisht,9529138194,bike,Clock Tower,2024-06-25,4.56
+D0355,Rohan Agarwal,9870769331,bike,Dalanwala,2025-10-03,3.85
+D0356,Nisha Kumar,9962421008,cycle,Jakhan,2025-11-19,4.41
+D0357,Saanvi Gupta,8393328075,bike,Race Course,2024-09-20,3.81
+D0358,Kabir Panwar,8184002261,bike,Dalanwala,2024-03-05,4.29
+D0359,Isha Rawat,9500571341,bike,Ballupur,2025-03-06,4.79
+D0360,Meera Chauhan,9257504162,bike,Dalanwala,2024-06-20,4.44
+D0361,Rahul Panwar,9935905887,bike,Prem Nagar,2024-01-26,4.25
+D0362,Saanvi Nautiyal,8139739968,bike,Bidholi,2024-07-24,4.85
+D0363,Sneha Thapa,9398685970,bike,ISBT,2026-06-08,4.59
+D0364,Payal Sharma,8319623672,bike,Patel Nagar,2024-11-24,4.03
+D0365,Riya Bisht,8414994474,bike,Dalanwala,2026-06-10,3.83
+D0366,Rohan Negi,8873942986,bike,Rajpur Road,2026-01-17,4.78
+D0367,Vivaan Panwar,9347971547,ev-scooter,Rajpur Road,2025-02-10,4.87
+D0368,Devansh Panwar,9726997553,bike,Bidholi,2026-04-18,4.25
+D0369,Devansh Gupta,8212927439,bike,Race Course,2026-05-27,4.36
+D0370,Ritika Rawat,8830592171,cycle,Race Course,2025-05-10,4.17
+D0371,Riya Bhatt,9494783512,bike,Jakhan,2025-05-04,4.55
+D0372,Nisha Dobhal,9286189728,ev-scooter,Ballupur,2025-09-20,4.01
+D0373,Isha Gupta,9708037571,ev-scooter,Rajpur Road,2025-10-25,4.39
+D0374,Rahul Nautiyal,8176243684,bike,Prem Nagar,2026-01-01,4.1
+D0375,Aditya Rana,8832535566,bike,Bidholi,2024-02-21,4.34
+D0376,Meera Nautiyal,9235689420,bike,Rajpur Road,2025-01-10,4.75
+D0377,Ritika Panwar,7394577631,ev-scooter,Prem Nagar,2024-07-08,4.36
+D0378,Nikita Agarwal,9104263212,bike,Dalanwala,2024-09-25,4.32
+D0379,Krishna Joshi,8615568485,bike,Rajpur Road,2025-09-27,3.93
+D0380,Manav Panwar,9351992702,cycle,Bidholi,2026-11-14,4.8
+D0381,Priya Dobhal,7790254891,bike,Sahastradhara Road,2025-06-05,4.43
+D0382,Krishna Chauhan,8532606811,bike,Bidholi,2024-12-17,4.51
+D0383,Isha Gupta,7703794124,ev-scooter,Prem Nagar,2024-01-08,3.83
+D0384,Isha Semwal,9119718099,ev-scooter,Prem Nagar,2025-06-12,4.96
+D0385,Varun Sharma,8842635240,ev-scooter,Ballupur,2024-06-16,4.7
+D0386,Varun Negi,8516132881,ev-scooter,Clement Town,2026-06-10,3.98
+D0387,Diya Sharma,8444611337,ev-scooter,Patel Nagar,2025-10-24,4.5
+D0388,Manav Dobhal,8989998435,ev-scooter,Bidholi,2025-11-02,4.29
+D0389,Reyansh Agarwal,9194354910,ev-scooter,Rajpur Road,2024-12-09,4.85
+D0390,Varun Bisht,9450302816,ev-scooter,Jakhan,2026-05-16,3.86
+D0391,Vivaan Gupta,8934719456,bike,Patel Nagar,2026-02-06,4.81
+D0392,Sneha Nautiyal,7260153819,bike,Dalanwala,2025-01-07,4.85
+D0393,Payal Uniyal,9118449983,ev-scooter,Race Course,2026-10-26,4.46
+D0394,Ishaan Singh,7767704699,ev-scooter,Dalanwala,2026-02-09,4.21
+D0395,Ishaan Bhatt,9695612518,bike,Prem Nagar,2024-12-02,4.44
+D0396,Diya Thapa,7871516237,ev-scooter,Dalanwala,2026-01-05,4.79
+D0397,Kritika Verma,8518346073,bike,Ballupur,2026-12-25,3.98
+D0398,Aditya Rana,9857479187,bike,Clement Town,2026-01-04,4.93
+D0399,Nisha Gupta,8670095951,cycle,Clement Town,2024-08-21,4.71
+D0400,Nikita Gupta,9420539188,bike,ISBT,2025-09-11,4.76

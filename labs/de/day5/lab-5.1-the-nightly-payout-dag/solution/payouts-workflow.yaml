@@ -1,0 +1,109 @@
+# DE 5.1 Path B - the same nightly payouts as the Airflow DAG, as a Workflow.
+# Before deploying:  sed -i "s/ME_HANDLE/$ME/g" payouts-workflow-$ME.yaml
+# Run with:          gcloud workflows run payouts-$ME --location=$REGION --data='{"day":"2026-05-31"}'
+main:
+  params: [args]
+  steps:
+    - init:
+        assign:
+          - project: ${sys.get_env("GOOGLE_CLOUD_PROJECT_ID")}
+          - day: ${args.day}
+          - payout_sql: |
+              CREATE TABLE IF NOT EXISTS bhooklagi_ME_HANDLE.rider_payouts (
+                payout_day DATE, rider_id STRING, deliveries INT64, on_time INT64, payout_inr INT64
+              ) PARTITION BY payout_day;
+              DELETE FROM bhooklagi_ME_HANDLE.rider_payouts WHERE payout_day = DATE '@@DAY';
+              INSERT INTO bhooklagi_ME_HANDLE.rider_payouts
+              SELECT DATE '@@DAY', rider_id, COUNT(*), COUNTIF(NOT is_late),
+                     COUNT(*) * 30 + COUNTIF(NOT is_late) * 10
+              FROM bhooklagi_ME_HANDLE.orders_staging
+              GROUP BY rider_id;
+          - check_sql: |
+              SELECT (SELECT COUNT(*) FROM bhooklagi_ME_HANDLE.orders_staging) > 0
+                 AND (SELECT COUNTIF(amount < 0) FROM bhooklagi_ME_HANDLE.orders_staging) = 0
+                 AND (SELECT COUNTIF(payout_inr < 0) FROM bhooklagi_ME_HANDLE.rider_payouts
+                        WHERE payout_day = DATE '@@DAY') = 0 AS ok
+          - summary_sql: |
+              CREATE TABLE IF NOT EXISTS bhooklagi_ME_HANDLE.payout_summary (
+                payout_day DATE, riders_paid INT64, orders_delivered INT64,
+                total_payout_inr INT64, late_pct FLOAT64, run_at TIMESTAMP);
+              DELETE FROM bhooklagi_ME_HANDLE.payout_summary WHERE payout_day = DATE '@@DAY';
+              INSERT INTO bhooklagi_ME_HANDLE.payout_summary
+              SELECT DATE '@@DAY',
+                (SELECT COUNT(*) FROM bhooklagi_ME_HANDLE.rider_payouts WHERE payout_day = DATE '@@DAY'),
+                (SELECT COUNT(*) FROM bhooklagi_ME_HANDLE.orders_staging),
+                (SELECT SUM(payout_inr) FROM bhooklagi_ME_HANDLE.rider_payouts WHERE payout_day = DATE '@@DAY'),
+                (SELECT ROUND(100 * COUNTIF(is_late) / COUNT(*), 2) FROM bhooklagi_ME_HANDLE.orders_staging),
+                CURRENT_TIMESTAMP();
+
+    - load_orders:
+        try:
+          call: googleapis.bigquery.v2.jobs.insert
+          args:
+            projectId: ${project}
+            body:
+              jobReference:
+                location: asia-south1
+              configuration:
+                load:
+                  sourceUris:
+                    - ${"gs://upes-de-ME_HANDLE-raw/incoming/orders_" + day + ".csv"}
+                  destinationTable:
+                    projectId: ${project}
+                    datasetId: bhooklagi_ME_HANDLE
+                    tableId: orders_staging
+                  sourceFormat: CSV
+                  skipLeadingRows: 1
+                  autodetect: true
+                  writeDisposition: WRITE_TRUNCATE
+        retry:
+          predicate: ${http.default_retry_predicate}
+          max_retries: 2
+          backoff:
+            initial_delay: 30
+            max_delay: 120
+            multiplier: 2
+
+    - rider_payouts:
+        call: googleapis.bigquery.v2.jobs.insert
+        args:
+          projectId: ${project}
+          body:
+            jobReference:
+              location: asia-south1
+            configuration:
+              query:
+                query: ${text.replace_all(payout_sql, "@@DAY", day)}
+                useLegacySql: false
+
+    - quality_gate:
+        call: googleapis.bigquery.v2.jobs.query
+        args:
+          projectId: ${project}
+          body:
+            query: ${text.replace_all(check_sql, "@@DAY", day)}
+            useLegacySql: false
+            location: asia-south1
+        result: check
+
+    - judge:
+        switch:
+          - condition: ${check.rows[0].f[0].v != "true"}
+            steps:
+              - fail_loudly:
+                  raise: ${"PAGE TANYA - quality gate failed for " + day}
+
+    - payout_summary:
+        call: googleapis.bigquery.v2.jobs.insert
+        args:
+          projectId: ${project}
+          body:
+            jobReference:
+              location: asia-south1
+            configuration:
+              query:
+                query: ${text.replace_all(summary_sql, "@@DAY", day)}
+                useLegacySql: false
+
+    - done:
+        return: ${"payouts done for " + day}

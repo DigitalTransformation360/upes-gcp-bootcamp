@@ -1,0 +1,17 @@
+[
+  {"name": "order_id",       "type": "STRING",    "mode": "REQUIRED", "description": "Unique order ID, e.g. O0000090"},
+  {"name": "order_ts",       "type": "TIMESTAMP", "mode": "REQUIRED", "description": "When the order was placed (source is IST, +05:30)"},
+  {"name": "customer_id",    "type": "STRING",    "mode": "NULLABLE", "description": "Customer ID, e.g. C02824"},
+  {"name": "restaurant_id",  "type": "STRING",    "mode": "NULLABLE", "description": "Restaurant ID, e.g. R0047"},
+  {"name": "area",           "type": "STRING",    "mode": "NULLABLE", "description": "Dehradun delivery area"},
+  {"name": "item_count",     "type": "INT64",     "mode": "NULLABLE", "description": "Number of item lines in the order"},
+  {"name": "amount",         "type": "NUMERIC",   "mode": "NULLABLE", "description": "Order value in rupees (exact decimal)"},
+  {"name": "payment_method", "type": "STRING",    "mode": "NULLABLE", "description": "UPI, CARD, WALLET or COD"},
+  {"name": "promo_code",     "type": "STRING",    "mode": "NULLABLE", "description": "Promo code, empty when none"},
+  {"name": "rider_id",       "type": "STRING",    "mode": "NULLABLE", "description": "Delivery rider ID, e.g. D0321"},
+  {"name": "promised_min",   "type": "INT64",     "mode": "NULLABLE", "description": "Delivery time promised in the app, minutes"},
+  {"name": "delivered_min",  "type": "INT64",     "mode": "NULLABLE", "description": "Actual delivery time, minutes"},
+  {"name": "is_late",        "type": "BOOL",      "mode": "NULLABLE", "description": "delivered_min > promised_min"},
+  {"name": "rating",         "type": "INT64",     "mode": "NULLABLE", "description": "Customer rating 1-5, empty when not rated"},
+  {"name": "channel",        "type": "STRING",    "mode": "NULLABLE", "description": "Where the order came from, e.g. app"}
+]

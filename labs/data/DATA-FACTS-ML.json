@@ -1,0 +1,57 @@
+{
+  "seed": 20261002,
+  "reviews": 4000,
+  "reviews_hinglish_pct": 34.4,
+  "reviews_by_rating": {
+    "1": 0,
+    "2": 250,
+    "3": 247,
+    "4": 1851,
+    "5": 1652
+  },
+  "helpcenter_articles": 12,
+  "menu_cards": [
+    {
+      "file": "menu-01-en-R0010.png",
+      "restaurant_id": "R0010",
+      "name": "Sulphur Steam Co.",
+      "language": "en",
+      "items": 9
+    },
+    {
+      "file": "menu-02-en-R0013.png",
+      "restaurant_id": "R0013",
+      "name": "Dakpathar Pizza Point",
+      "language": "en",
+      "items": 9
+    },
+    {
+      "file": "menu-03-en-R0026.png",
+      "restaurant_id": "R0026",
+      "name": "Ghanta Ghar Sambar Corner",
+      "language": "en",
+      "items": 9
+    },
+    {
+      "file": "menu-04-en-R0035.png",
+      "restaurant_id": "R0035",
+      "name": "Malsi Chai Station",
+      "language": "en",
+      "items": 7
+    },
+    {
+      "file": "menu-05-hi-R0041.png",
+      "restaurant_id": "R0041",
+      "name": "Basmati Dhaba Station",
+      "language": "hi",
+      "items": 9
+    },
+    {
+      "file": "menu-06-hi-R0057.png",
+      "restaurant_id": "R0057",
+      "name": "Tibetan Tikki Express",
+      "language": "hi",
+      "items": 6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# ML 4.4 — illustration only (NOT run in class): CI/CD/CT for the ETA pipeline with Cloud Build.
+# A trigger on the main branch of the repo that holds pipeline.py and features.sql would:
+#   CI  - test the code and compile the pipeline (a broken pipeline never reaches the cloud)
+#   CD  - store the compiled template where the scheduler can find it
+#   CT  - start a training run; the evaluate-and-gate step decides whether the model is promoted
+# Substitutions _ME and _REGION are set on the trigger. ⚠️ VERIFY-ON-GCP before using for real.
+steps:
+  - id: install
+    name: python:3.11-slim
+    entrypoint: bash
+    args: ["-c", "pip install --target=/workspace/.deps 'kfp>=2.7,<3' google-cloud-aiplatform pytest"]
+
+  - id: test-and-compile  # CI
+    name: python:3.11-slim
+    entrypoint: bash
+    env: ["PYTHONPATH=/workspace/.deps"]
+    args: ["-c", "python -m pytest -q tests/ && python pipeline.py compile"]
+
+  - id: publish-template  # CD
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: bash
+    args: ["-c", "gcloud storage cp eta_pipeline.yaml gs://upes-de-${_ME}-clean/pipeline-templates/eta_pipeline-${SHORT_SHA}.yaml"]
+
+  - id: run-training  # CT
+    name: python:3.11-slim
+    entrypoint: bash
+    env: ["PYTHONPATH=/workspace/.deps", "ME=${_ME}", "PROJECT_ID=${PROJECT_ID}", "REGION=${_REGION}", "FEATURES_SQL=features.sql"]
+    args: ["-c", "python pipeline.py 60"]
+
+substitutions:
+  _ME: trainer
+  _REGION: asia-south1
+options:
+  logging: CLOUD_LOGGING_ONLY

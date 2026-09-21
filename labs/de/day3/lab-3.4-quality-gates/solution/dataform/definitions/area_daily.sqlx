@@ -1,0 +1,27 @@
+config {
+  type: "table",
+  description: "Gold: orders and revenue per area per day.",
+  dependencies: ["assert_orders_sane"],
+  bigquery: {
+    partitionBy: "order_date",
+    clusterBy: ["area"]
+  },
+  assertions: {
+    uniqueKey: ["order_date", "area"],
+    nonNull: ["order_date", "area", "orders", "revenue"],
+    rowConditions: [
+      "orders > 0",
+      "revenue > 0",
+      "order_date BETWEEN '2026-05-01' AND '2026-05-31'"
+    ]
+  }
+}
+
+SELECT
+  order_date,
+  area,
+  COUNT(*)         AS orders,
+  SUM(amount)      AS revenue,
+  COUNTIF(is_late) AS late_orders
+FROM ${ref("stg_orders")}
+GROUP BY order_date, area

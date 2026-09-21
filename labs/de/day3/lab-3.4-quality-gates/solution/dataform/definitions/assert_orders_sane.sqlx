@@ -1,0 +1,12 @@
+config {
+  type: "assertion",
+  description: "Every order has an id, a positive amount and a known payment method."
+}
+
+-- An assertion returns the BAD rows. Zero rows = pass.
+-- Step 10 of the guide temporarily adds:   OR rating IS NULL   (and then removes it again).
+SELECT order_id, amount, payment_method
+FROM ${ref("stg_orders")}
+WHERE order_id IS NULL
+   OR amount <= 0
+   OR payment_method NOT IN ("UPI", "CARD", "WALLET", "COD")

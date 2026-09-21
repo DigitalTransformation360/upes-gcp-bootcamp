@@ -1,0 +1,5 @@
+config {
+  type: "declaration",
+  name: "orders_clean",
+  description: "Cleaned orders from DE 3.3. Dataform reads it, never writes it."
+}

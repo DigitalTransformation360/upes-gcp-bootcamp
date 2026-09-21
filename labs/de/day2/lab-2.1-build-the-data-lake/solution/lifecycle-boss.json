@@ -1,0 +1,27 @@
+{
+  "rule": [
+    {
+      "action": { "type": "SetStorageClass", "storageClass": "NEARLINE" },
+      "condition": {
+        "age": 30,
+        "matchesStorageClass": ["STANDARD"],
+        "matchesPrefix": ["bhooklagi/"]
+      }
+    },
+    {
+      "action": { "type": "SetStorageClass", "storageClass": "COLDLINE" },
+      "condition": {
+        "age": 90,
+        "matchesStorageClass": ["NEARLINE"],
+        "matchesPrefix": ["bhooklagi/"]
+      }
+    },
+    {
+      "action": { "type": "Delete" },
+      "condition": {
+        "age": 1,
+        "matchesPrefix": ["tmp/"]
+      }
+    }
+  ]
+}

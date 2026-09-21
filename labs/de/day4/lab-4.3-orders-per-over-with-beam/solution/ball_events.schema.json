@@ -1,0 +1,13 @@
+[
+  {"name": "match_id",  "type": "STRING"},
+  {"name": "innings",   "type": "INTEGER"},
+  {"name": "over",      "type": "INTEGER"},
+  {"name": "ball",      "type": "INTEGER"},
+  {"name": "batter",    "type": "STRING"},
+  {"name": "bowler",    "type": "STRING"},
+  {"name": "runs",      "type": "INTEGER"},
+  {"name": "is_four",   "type": "BOOLEAN"},
+  {"name": "is_six",    "type": "BOOLEAN"},
+  {"name": "is_wicket", "type": "BOOLEAN"},
+  {"name": "event_ts",  "type": "TIMESTAMP"}
+]
