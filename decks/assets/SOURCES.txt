@@ -1,0 +1,16 @@
+﻿Logo and icon sources (downloaded 17 Sep 2026)
+- icons/*.png: Google Cloud legacy product icons, https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip (from https://cloud.google.com/icons), converted SVG->PNG 384px. Name map in build/prep-assets.js.
+- logos/beam.png: https://beam.apache.org/images/logos/full-color/nameless/beam-logo-full-color-nameless.svg (Apache Beam, (R) The Apache Software Foundation)
+- logos/spark.png: https://spark.apache.org/images/spark-logo-trademark.png (Apache Spark, TM The Apache Software Foundation)
+- logos/airflow.png: https://raw.githubusercontent.com/apache/airflow/main/airflow-core/docs/img/logos/airflow_transparent.png (Apache Airflow, TM The Apache Software Foundation)
+- logos/360dt-*.png, python.png, github.png, docker.png: copied from weather-demo/fde-reel-assets/logos
+- fonts: Poppins (OFL, github.com/google/fonts), JetBrains Mono v2.304 (OFL, github.com/JetBrains/JetBrainsMono)
+- logos/sklearn.png: github.com/scikit-learn/scikit-learn doc/logos/scikit-learn-logo-without-subtitle.svg (18 Sep 2026)
+- logos/pandas.png: pandas.pydata.org/static/img/pandas_mark.svg
+- logos/jupyter.png: github.com/jupyter/design logos/Logo Mark/logomark-orangebody-greyplanets.svg
+- logos/pytorch.png: github.com/pytorch/pytorch docs/source/_static/img/pytorch-logo-dark.svg
+- logos/kubeflow.png: github.com/kubeflow/website static/images/logo.svg
+- logos/xgboost.png: github.com/dmlc/dmlc.github.io img/logo-m/xgboost.png
+- logos/fastapi.png: copied from weather-demo/fde-reel-assets/logos/tools
+- icons (ML): automl, vision, translate, naturallanguage, documentai, gpu, tpu, artifacts, recommendations, speech from the Google Cloud legacy icon pack
+- logos/anthropic-partner.png: official Anthropic + Claude partner lockup, copied from weather-demo/fde-webinar-reel-assets/logos/lockups/fde-email-partner-anthropic-claude.png (shown with 'Authorized Training Partner' on every slide)

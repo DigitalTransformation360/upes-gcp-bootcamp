@@ -1,0 +1,11 @@
+# Scripts and data run in Cloud Shell (Linux): keep LF everywhere, even on
+# Windows checkouts. render.ps1 is the one thing that must stay CRLF-friendly.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pptx binary
+*.ttf binary
+*.aac binary

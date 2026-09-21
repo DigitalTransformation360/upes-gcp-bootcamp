@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Google Cloud Bootcamp — UPES Dehradun</title>
+<style>
+  @page { size: A4; margin: 13mm 13mm; }
+  * { box-sizing: border-box; }
+  :root { --ink:#111111; --red:#E5342A; --grey:#6B6B75; --line:#E2DCD2; --cream:#F7F3EC; --dark:#0F0F12; --blue:#1A73E8; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Poppins, "Segoe UI", sans-serif; color: var(--ink); font-size: 9.2pt; line-height: 1.42; }
+  h1 { font-size: 21pt; line-height: 1.1; margin: 0 0 2mm; letter-spacing: -0.01em; }
+  h2 { font-size: 12pt; margin: 6mm 0 2.5mm; padding-bottom: 1.4mm; border-bottom: 2px solid var(--ink); }
+  h2 .who { font-weight: 400; color: var(--grey); font-size: 9pt; margin-left: 2mm; }
+  .kicker { color: var(--red); font-weight: 700; font-size: 8.2pt; letter-spacing: 0.12em; text-transform: uppercase; }
+  .lede { color: #2E2E36; font-size: 10.2pt; max-width: 150mm; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8mm; border-bottom: 3px solid var(--red); padding-bottom: 4mm; }
+  header img { height: 15mm; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 4mm 0 0; }
+  .fact { background: var(--cream); border-radius: 2.4mm; padding: 3mm 3.4mm; }
+  .fact .v { font-weight: 700; font-size: 12.5pt; display: block; line-height: 1.15; }
+  .fact .l { color: var(--grey); font-size: 7.9pt; }
+  table { width: 100%; border-collapse: collapse; page-break-inside: avoid; }
+  th { background: var(--ink); color: #fff; text-align: left; font-size: 8.2pt; padding: 1.8mm 2.4mm; font-weight: 600; }
+  td { padding: 1.8mm 2.4mm; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 8.6pt; }
+  tr:nth-child(even) td { background: #FBF9F6; }
+  td.t { white-space: nowrap; font-weight: 600; width: 13mm; color: var(--red); }
+  td.lab { width: 60mm; }
+  .lab b { display: block; }
+  .lab span { color: var(--grey); }
+  .day { display: flex; align-items: baseline; gap: 3mm; margin: 4.5mm 0 1.8mm; page-break-after: avoid; }
+  .day .n { background: var(--red); color: #fff; font-weight: 700; font-size: 8.4pt; padding: 1mm 2.4mm; border-radius: 1.6mm; white-space: nowrap; }
+  .day .n.ml { background: var(--blue); }
+  .day h3 { font-size: 11.5pt; margin: 0; }
+  .day .s { color: var(--grey); font-size: 8.4pt; }
+  .block { page-break-inside: avoid; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  ul { margin: 1.5mm 0 0; padding-left: 4.5mm; }
+  li { margin-bottom: 1.1mm; }
+  .box { background: var(--cream); border-radius: 2.4mm; padding: 3.2mm 3.8mm; }
+  .box.dark { background: var(--dark); color: #fff; }
+  .box h4 { margin: 0 0 1.4mm; font-size: 9.6pt; }
+  .tag { display: inline-block; font-size: 7.6pt; font-weight: 700; color: #fff; background: var(--red); border-radius: 1.4mm; padding: 0.4mm 1.8mm; margin-right: 1.5mm; }
+  .tag.ml { background: var(--blue); }
+  footer { margin-top: 5mm; padding-top: 3mm; border-top: 1px solid var(--line); color: var(--grey); font-size: 7.5pt; display: flex; justify-content: space-between; }
+  .pb { page-break-before: always; }
+  .note { color: var(--grey); font-size: 7.9pt; margin-top: 2mm; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="kicker">Five-day hands-on bootcamp · two tracks</div>
+    <h1>Google Cloud Bootcamp:<br>Data Engineering &amp; ML Engineering</h1>
+    <div class="lede">Five days of building, not watching. One shared day on cloud, data and AI, then two
+      parallel tracks. Every session ends with something the student built running on their own screen.</div>
+  </div>
+  <img src="../decks/assets/logos/360dt-logo.png" alt="360 Digital Transformation">
+</header>
+
+<div class="facts">
+  <div class="fact"><span class="v">5 days</span><span class="l">Day 1 shared · Days 2–5 by track · 6 teaching hours a day</span></div>
+  <div class="fact"><span class="v">45 labs</span><span class="l">4 core + 1 bonus lab every day, per track</span></div>
+  <div class="fact"><span class="v">2 capstones</span><span class="l">Team builds, demoed and judged on Day 5</span></div>
+  <div class="fact"><span class="v">~130 students</span><span class="l">B.Tech 4th year · basic Python and SQL</span></div>
+</div>
+
+<h2>How it fits together</h2>
+<div class="two">
+  <div>
+    <p style="margin-top:0">Everything runs on one story: <b>BhookLagi</b>, a fictional 10-minute food delivery
+    startup in Dehradun. On Day 1 everyone joins as an intern. From Day 2 the data engineers build its data
+    platform while the ML engineers build its AI — and on the last evening both have to survive the
+    <b>DPL final</b>, the night the whole city orders food between overs.</p>
+    <p>Each session follows one rhythm: a real problem, the idea behind it, a picture of the architecture, how a
+    real company solves it, how it breaks in production, then a lab. Quizzes, polls and live reveals every
+    few minutes. Easy to medium-easy by design; a bonus lab and a "boss level" task keep fast students busy.</p>
+  </div>
+  <div class="box">
+    <h4>What students walk out with</h4>
+    <ul>
+      <li><span class="tag">DE</span>A zoned data lake, a partitioned warehouse, clean gold tables with quality gates</li>
+      <li><span class="tag">DE</span>A live streaming pipeline (Pub/Sub, Beam/Dataflow) and an Airflow DAG</li>
+      <li><span class="tag ml">ML</span>Four BigQuery ML models, a notebook model, experiments, OCR and translation</li>
+      <li><span class="tag ml">ML</span>A model live on Cloud Run, an ML pipeline, a Gemini support bot with guardrails</li>
+      <li>A team capstone demo, and every guide, dataset and deck to keep</li>
+    </ul>
+  </div>
+</div>
+
+<div class="block">
+<div class="day"><span class="n">DAY 1</span><h3>Cloud, data and AI: the big picture</h3><span class="s">Everyone together</span></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Why cloud, why data. Projects, IAM and least privilege, regions, APIs, the Console and Cloud Shell, billing.</td><td class="lab"><b>1.1 Hello Cloud</b><span>Cloud Shell, first bucket, first commands · 35 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Where data lives: Cloud Storage, Cloud SQL, AlloyDB, Spanner, Bigtable, Firestore, BigQuery. Lake vs warehouse vs lakehouse.</td><td class="lab"><b>1.2 First queries in BigQuery</b><span>Load orders, answer five business questions · 40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>What a pipeline is, batch vs streaming, dashboards. The BhookLagi story and both tracks' journeys.</td><td class="lab"><b>1.3 Your first dashboard</b><span>Data Studio on BigQuery · 40 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>AI on Google Cloud: ready-made APIs, BigQuery ML, AutoML, custom training, Gemini.</td><td class="lab"><b>1.4 Predict late deliveries with SQL</b><span>A first ML model · 45 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, pick your track.</td><td class="lab"><b>1.5 Bonus: what is India searching for?</b><span>Google Trends public data</span></td></tr>
+</table>
+</div>
+
+<h2 class="pb">Track A — Data Engineering <span class="who">Siddarth &amp; Vikas · aligned to Professional Data Engineer</span></h2>
+
+<div class="block">
+<div class="day"><span class="n">DE · DAY 2</span><h3>Build the lake, load the warehouse</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>The data engineer's job. CSV, JSON, Avro, Parquet, Iceberg. EL vs ELT vs ETL.</td><td class="lab"><b>DE 2.1 Build the data lake</b><span>Zones, 31 days of files, lifecycle rules · 40 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Cloud Storage in depth; loading BigQuery with autodetect vs explicit schemas.</td><td class="lab"><b>DE 2.2 Load it up</b><span>bq load, schemas that survive production · 40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Nested and repeated fields: an order holds an array of dishes.</td><td class="lab"><b>DE 2.3 Unpack the orders</b><span>UNNEST, top dishes per area · 40 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>External tables, Lakehouse and Iceberg, no-code ingestion.</td><td class="lab"><b>DE 2.4 Query the lake without loading it</b><span>External vs native, compared · 40 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, exam corner.</td><td class="lab"><b>DE 2.5 Bonus: 117 years of Uttarakhand rain</b><span>Real data.gov.in data</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n">DE · DAY 3</span><h3>Make it fast, clean and cheap</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>How BigQuery bills; partitioning, clustering, dry runs.</td><td class="lab"><b>DE 3.1 The bill saver</b><span>Same query, a fraction of the cost · 40 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Materialised views, the query cache, approximate functions.</td><td class="lab"><b>DE 3.2 Make the dashboard instant</b><span>35 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>ELT bronze to gold; cleaning dirty data; MERGE for duplicates.</td><td class="lab"><b>DE 3.3 Raw to gold</b><span>45 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>Data quality: assertions, Dataform, scheduled queries, quality scans.</td><td class="lab"><b>DE 3.4 Quality gates</b><span>45 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, exam corner.</td><td class="lab"><b>DE 3.5 Bonus: share it safely</b><span>An authorised view</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n">DE · DAY 4</span><h3>Real time: DPL final night</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Events, not tables. Pub/Sub: topics, subscriptions, retention, dead-letter, fan-out.</td><td class="lab"><b>DE 4.1 Ball-by-ball on Pub/Sub</b><span>35 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Streaming into BigQuery with no pipeline code; live dashboards.</td><td class="lab"><b>DE 4.2 Live orders into BigQuery</b><span>40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Apache Beam and Dataflow: windows, watermarks, late data.</td><td class="lab"><b>DE 4.3 Orders per over with Beam</b><span>50 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>Event-driven loading with Cloud Run functions; duplicates and poison messages.</td><td class="lab"><b>DE 4.4 The auto-loader</b><span>40 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>The six-then-order-spike reveal. Quiz, recap.</td><td class="lab"><b>DE 4.5 Bonus: live Wikipedia edits</b><span>A real world stream</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n">DE · DAY 5</span><h3>Automate it, protect it, ship it</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Orchestration: Cloud Scheduler, Workflows, Managed Service for Apache Airflow.</td><td class="lab"><b>DE 5.1 The nightly payout DAG</b><span>45 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Protecting data: Sensitive Data Protection, Knowledge Catalog, row and column security.</td><td class="lab"><b>DE 5.2 Hide the phone numbers</b><span>40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Monitoring, logging, cost, budgets. The certification map and next steps.</td><td class="lab"><b>DE 5.3 Who burned the budget?</b><span>35 min</span></td></tr>
+  <tr><td class="t">3:00</td><td><b>Capstone:</b> the DPL War Room, teams of four or five.</td><td class="lab"><b>DE 5.4 Capstone</b><span>90 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Demos, judging, feedback.</td><td class="lab"><b>DE 5.5 Bonus: forecast tomorrow's rush</b><span>BigQuery ML time series</span></td></tr>
+</table>
+</div>
+
+<h2 class="pb">Track B — ML Engineering <span class="who">Bipeen · aligned to Professional Machine Learning Engineer</span></h2>
+
+<div class="block">
+<div class="day"><span class="n ml">ML · DAY 2</span><h3>Machine learning with just SQL</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>What ML really is; supervised vs unsupervised; features from SQL.</td><td class="lab"><b>ML 2.1 Predict delivery time</b><span>Regression in BigQuery ML · 40 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Evaluating models: error, precision, recall, thresholds, imbalance.</td><td class="lab"><b>ML 2.2 Will it be late? Pick your threshold</b><span>45 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Unsupervised learning: customer segments with k-means.</td><td class="lab"><b>ML 2.3 The customer tribes of Doon</b><span>40 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>Time series and forecasting with ARIMA_PLUS.</td><td class="lab"><b>ML 2.4 Forecast match night</b><span>40 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, exam corner.</td><td class="lab"><b>ML 2.5 Bonus: why did the model say that?</b><span>Explainability</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n ml">ML · DAY 3</span><h3>Notebooks, AutoML and ready-made AI</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Notebooks: pandas exploration and a scikit-learn pipeline.</td><td class="lab"><b>ML 3.1 Explore and model in a notebook</b><span>45 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Experiments, hyperparameters, overfitting.</td><td class="lab"><b>ML 3.2 Three experiments, one winner</b><span>40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>AutoML, Model Garden, choosing the right model type.</td><td class="lab"><b>ML 3.3 AutoML vs you</b><span>35 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>Ready-made AI: Vision, Translate, Natural Language, Document AI.</td><td class="lab"><b>ML 3.4 Read the menu card</b><span>OCR + translation, incl. Hindi · 40 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, exam corner.</td><td class="lab"><b>ML 3.5 Bonus: what are customers saying?</b><span>Sentiment, English + Hinglish</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n ml">ML · DAY 4</span><h3>From notebook to a live model</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Training at scale, hardware choices, Model Registry and versions.</td><td class="lab"><b>ML 4.1 Register your model</b><span>35 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Serving: batch vs online, Cloud Run, A/B and canary.</td><td class="lab"><b>ML 4.2 Put your model live on Cloud Run</b><span>45 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Batch prediction and consistent features.</td><td class="lab"><b>ML 4.3 Predict tonight's orders in batch</b><span>35 min</span></td></tr>
+  <tr><td class="t">3:00</td><td>MLOps: pipelines, retraining, CI/CD/CT.</td><td class="lab"><b>ML 4.4 A three-step ML pipeline</b><span>50 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Quiz, recap, exam corner.</td><td class="lab"><b>ML 4.5 Bonus: canary release</b><span>Traffic split demo</span></td></tr>
+</table>
+</div>
+
+<div class="block">
+<div class="day"><span class="n ml">ML · DAY 5</span><h3>Generative AI, safety and monitoring</h3></div>
+<table>
+  <tr><th>Time</th><th>Session</th><th class="lab">Hands-on lab</th></tr>
+  <tr><td class="t">9:00</td><td>Gemini for real apps: prompts, context, grounding in your own documents.</td><td class="lab"><b>ML 5.1 The BhookLagi support bot</b><span>45 min</span></td></tr>
+  <tr><td class="t">10:45</td><td>Evaluating and guarding gen AI: LLM-as-a-judge, safety, PII.</td><td class="lab"><b>ML 5.2 Judge and guard your bot</b><span>40 min</span></td></tr>
+  <tr><td class="t">1:15</td><td>Monitoring: drift, skew, bias, explainability.</td><td class="lab"><b>ML 5.3 The model that forgot match night</b><span>35 min</span></td></tr>
+  <tr><td class="t">3:00</td><td><b>Capstone:</b> BhookLagi AI, teams of four or five.</td><td class="lab"><b>ML 5.4 Capstone</b><span>90 min</span></td></tr>
+  <tr><td class="t">4:30</td><td>Demos, judging, feedback.</td><td class="lab"><b>ML 5.5 Bonus: auto-reply to reviews</b><span>Gemini in BigQuery</span></td></tr>
+</table>
+</div>
+
+<div class="two" style="margin-top:6mm">
+  <div class="box dark">
+    <h4>Certification alignment</h4>
+    <p style="margin:0 0 1.6mm">Every day ends with a recap mapped to the official exam guide: <b>Professional Data
+    Engineer</b> for Track A, <b>Professional Machine Learning Engineer</b> for Track B. For final-year students we
+    also point at <b>Associate Data Practitioner</b> as a realistic first certification.</p>
+    <p style="margin:0; font-size:7.9pt; color:#B9B9C3">Exams are booked and run by Google and are not part of this
+    program. We prepare students for the material; we do not promise an exam result.</p>
+  </div>
+  <div class="box">
+    <h4>What the college provides</h4>
+    <ul style="margin-top:0">
+      <li>Two rooms from Day 2 (one per track), one laptop per student, stable internet — a browser is all they need</li>
+      <li>Projector, whiteboard and speakers in each room</li>
+      <li>Students signed in with a Google account before Day 1 (a 10-minute pre-work guide is provided)</li>
+      <li>Seating for teams of four to five on Day 5</li>
+    </ul>
+    <div class="note">Cloud costs, the lab project and all access are arranged by 360 Digital Transformation.
+      Students need no credit card.</div>
+  </div>
+</div>
+
+<footer>
+  <span>360 Digital Transformation · Google Cloud Bootcamp for UPES Dehradun</span>
+  <span>Outline v2.0 · 18 Sep 2026</span>
+</footer>
+
+</body>
+</html>
